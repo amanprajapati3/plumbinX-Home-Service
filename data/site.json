@@ -1,0 +1,2928 @@
+{
+  "HomeServiceIndustries": {
+    "templateComponents": {
+      "template-1": {
+        "shared": {
+          "Header": "HomeServiceHeader1",
+          "Footer": "HomeServiceFooter1"
+        },
+        "pages": {
+          "home": {
+            "components": [
+              {
+                "key": "Banner",
+                "component": "HomeServiceBanner1"
+              },
+              {
+                "key": "AboutPage",
+                "component": "HomeServiceAboutPage1"
+              },
+              {
+                "key": "HowWeWork",
+                "component": "HomeServiceHowWeWork1"
+              },
+              {
+                "key": "Service",
+                "component": "HomeServiceService1"
+              },
+              {
+                "key": "Testimonial",
+                "component": "HomeServiceTestimonial1"
+              },
+              {
+                "key": "Blog",
+                "component": "HomeServiceBlog1"
+              }
+            ]
+          },
+          "about": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "BannerPage"
+              },
+              {
+                "key": "About",
+                "component": "HomeServiceAboutPage1"
+              },
+              {
+                "key": "HowWeWork",
+                "component": "HomeServiceHowWeWork1"
+              }
+            ]
+          },
+          "service": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "BannerPage"
+              },
+              {
+                "key": "Service",
+                "component": "HomeServiceService1"
+              }
+            ]
+          },
+          "blog": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "BannerPage"
+              },
+              {
+                "key": "Blog",
+                "component": "HomeServiceBlog1"
+              }
+            ]
+          },
+          "testimonial": {
+            "components": [
+              {
+                "key": "PageBanner",
+                "component": "BannerPage"
+              },
+              {
+                "key": "Testimonial",
+                "component": "HomeServiceTestimonial1"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "sections": {
+      "Header": {
+        "variants": {
+          "HomeServiceHeader1": {
+            "site": {
+              "siteName": "PlumbinX",
+              "logo": {
+                "light": "/logo.webp"
+              },
+              "ctaButton": {
+                "label": "Contact Us",
+                "href": "/contact"
+              }
+            },
+            "nav": [
+              {
+                "label": "Home",
+                "href": "/"
+              },
+              {
+                "label": "About",
+                "href": "#",
+                "children": [
+                  {
+                    "label": "About Us",
+                    "href": "/about"
+                  },
+                  {
+                    "label": "Why Choose Us",
+                    "href": "/choose"
+                  },
+                  {
+                    "label": "Mission & Vision",
+                    "href": "/mission"
+                  }
+                ]
+              },
+              {
+                "label": "Our Service",
+                "href": "/service"
+              },
+              {
+                "label": "Gallery",
+                "href": "/gallery"
+              },
+              {
+                "label": "Price",
+                "href": "/price"
+              },
+              {
+                "label": "Our Team",
+                "href": "/team"
+              },
+              {
+                "label": "Our Blogs",
+                "href": "/blog"
+              }
+            ]
+          }
+        }
+      },
+      "Footer": {
+        "variants": {
+          "HomeServiceFooter1": {
+            "logoImage": "/logo.webp",
+            "desc": "PlumbinX delivers reliable plumbing solutions for homes and businesses. From quick fixes to full installations, our expert team is here to keep your water flowing safely.",
+            "socialLinks": [
+              {
+                "label": "facebook",
+                "href": "https://www.facebook.com/"
+              },
+              {
+                "label": "instagram",
+                "href": "https://www.instagram.com/"
+              },
+              {
+                "label": "twitter",
+                "href": "https://www.twitter.com/"
+              },
+              {
+                "label": "google",
+                "href": "https://www.google.com/"
+              }
+            ],
+            "columns": [
+              {
+                "title": "Quick Links",
+                "links": [
+                  {
+                    "label": "Testimonial",
+                    "href": "/testimonial"
+                  },
+                  {
+                    "label": "Enquiry",
+                    "href": "/enquiry"
+                  },
+                  {
+                    "label": "FAQ",
+                    "href": "/faq"
+                  },
+                  {
+                    "label": "Thank you",
+                    "href": "/thank-you"
+                  }
+                ]
+              },
+              {
+                "title": "Explore Services",
+                "links": [
+                  {
+                    "label": "Leak Repairs",
+                    "href": "/service/leak-detection-repair"
+                  },
+                  {
+                    "label": "Drain Cleaning",
+                    "href": "/service/drain-cleaning"
+                  },
+                  {
+                    "label": "Pipe Replacement",
+                    "href": "/service/pipe-replacement"
+                  },
+                  {
+                    "label": "Water Heaters",
+                    "href": "/service/water-heater-services"
+                  },
+                  {
+                    "label": "Emergency Plumbing",
+                    "href": "/service/emergency-plumbing"
+                  }
+                ]
+              },
+              {
+                "title": "Contact Us",
+                "links": [
+                  {
+                    "label": "Request Service",
+                    "href": "/contact-us"
+                  },
+                  {
+                    "label": "Call Us",
+                    "href": "tel:+10000000"
+                  },
+                  {
+                    "label": "Appointment",
+                    "href": "/enquiry"
+                  }
+                ]
+              }
+            ],
+            "newsletter": {
+              "placeholder": "Search services...",
+              "buttonLabel": "Search"
+            },
+            "copyright": "Copyright ©PenoLab. All rights reserved.",
+            "legalLinks": [
+              {
+                "label": "Refund Policy",
+                "href": "/refund-policy"
+              },
+              {
+                "label": "Privacy Policy",
+                "href": "/privacy-policy"
+              },
+              {
+                "label": "Cookie Policy",
+                "href": "/cookie-policy"
+              },
+              {
+                "label": "Terms & Conditions",
+                "href": "/terms-and-conditions"
+              }
+            ],
+            "aboutTitle": "About Us",
+            "contact": {
+              "title": "Contact Us",
+              "items": [
+                {
+                  "label": "Phone",
+                  "value": "+1 (000) 000-0000",
+                  "href": "tel:+10000000"
+                },
+                {
+                  "label": "Email",
+                  "value": "info@plumbinx.com",
+                  "href": "mailto:info@plumbinx.com"
+                },
+                {
+                  "label": "Address",
+                  "value": "2464 Royal Ln, Mesa, New Jersey 45463",
+                  "href": "https://maps.google.com/?q=2464+Royal+Ln+Mesa+New+Jersey+45463"
+                }
+              ]
+            }
+          }
+        }
+      },
+      "Banner": {
+        "variants": {
+          "HomeServiceBanner1": [
+            {
+              "title": "Reliable Plumbing Solutions for",
+              "highlightedTitle": "Homes & Businesses",
+              "buttons": [
+                {
+                  "label": "Schedule Your Visit",
+                  "href": "/enquiry",
+                  "variant": "secondary",
+                  "icon": "arrow-up-right"
+                }
+              ],
+              "bgImageUrl": "/banner.webp",
+              "sideCard": {
+                "text": "Fast affordable plumbing service expertly completed with care every time you ask for",
+                "image": "/banner2.webp",
+                "imageAlt": "Smiling plumber holding pipe fittings"
+              }
+            }
+          ]
+        }
+      },
+      "AboutPage": {
+        "variants": {
+          "HomeServiceAboutPage1": {
+            "eyebrow": "About Our Company",
+            "breadcrumb": {
+              "image": "/banner.webp",
+              "home": {
+                "label": "Home",
+                "href": "/"
+              },
+              "title": {
+                "normal": "About",
+                "highlighted": "Us"
+              },
+              "current": "About Us"
+            },
+            "title": "Plumbing Expertise That Brings You",
+            "highlightedTitle": "Comfort Today.",
+            "desc": "With years of experience, we keep systems flowing. Our licensed professionals ensure peace of mind through precision, safety, & modern techniques for every home & business.",
+            "features": [
+              {
+                "icon": "shield",
+                "title": "Licensed & Insured",
+                "description": "Qualified professionals deliver every job with your safety and peace of mind in mind."
+              },
+              {
+                "icon": "clock",
+                "title": "Fast, Reliable Service",
+                "description": "We respond promptly and work efficiently to get your plumbing back on track."
+              },
+              {
+                "icon": "dollar",
+                "title": "Clear, Upfront Pricing",
+                "description": "You get honest recommendations and clear pricing before work begins."
+              },
+              {
+                "icon": "wrench",
+                "title": "Quality Workmanship",
+                "description": "Careful repairs and installations are completed to last."
+              }
+            ],
+            "videoImage": "/about.webp",
+            "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+            "sideImages": {
+              "mainLeft": "/about.webp",
+              "subRight": "/about2.webp"
+            },
+            "stats": [
+              {
+                "number": "95",
+                "suffix": "%",
+                "label": "Customer Satisfaction"
+              },
+              {
+                "number": "1,000",
+                "suffix": "+",
+                "label": "Successful Calls Yearly"
+              },
+              {
+                "number": "500",
+                "suffix": "+",
+                "label": "Homes Serviced Monthly"
+              }
+            ],
+            "button": {
+              "label": "More About Us",
+              "href": "/about"
+            }
+          }
+        }
+      },
+      "HowWeWork": {
+        "variants": {
+          "HomeServiceHowWeWork1": {
+            "eyebrow": "How We Work",
+            "title": {
+              "normal": "Simple Process for",
+              "highlighted": "Stress-Free Plumbing"
+            },
+            "desc": "A simple three-step process inspection, recommendation, and execution designed to make your plumbing experience quick, clear, & hassle-free.",
+            "image": "/process.webp",
+            "highlightCard": {
+              "text": "Experienced, licensed pros keeping your plumbing running safely & smoothly.",
+              "image": "/process.webp"
+            },
+            "button": {
+              "label": "Book an Inspection",
+              "href": "/enquiry"
+            },
+            "steps": [
+              {
+                "id": 1,
+                "number": "01",
+                "title": "Inspection",
+                "desc": "We identify the root cause using advanced precision tools, ensuring accurate diagnostics and eliminating unnecessary repairs or recurring plumbing issues."
+              },
+              {
+                "id": 2,
+                "number": "02",
+                "title": "Recommendation",
+                "desc": "Clear, upfront solutions are tailored specifically to your unique plumbing needs, with honest pricing and transparent communication from start to finish."
+              },
+              {
+                "id": 3,
+                "number": "03",
+                "title": "Execution",
+                "desc": "Fast, reliable service is delivered promptly, minimizing disruption to your home or business and restoring full plumbing function without delay."
+              }
+            ]
+          }
+        }
+      },
+      "Service": {
+        "variants": {
+          "HomeServiceService1": {
+            "eyebrow": "Our Services",
+            "title": {
+              "normal": "All-in-One",
+              "highlighted": "Plumbing Services"
+            },
+            "description": "From quick repairs to complete installations, our licensed plumbers keep your water flowing. Explore dependable solutions for your home or business.",
+            "services": [
+              {
+                "id": "leak-detection-repair",
+                "slug": "leak-detection-repair",
+                "href": "/service/leak-detection-repair",
+                "image": "/service1.webp",
+                "title": "Leak Detection & Repair"
+              },
+              {
+                "id": "drain-cleaning",
+                "slug": "drain-cleaning",
+                "href": "/service/drain-cleaning",
+                "image": "/service2.webp",
+                "title": "Professional Drain Cleaning"
+              },
+              {
+                "id": "emergency-plumbing",
+                "slug": "emergency-plumbing",
+                "href": "/service/emergency-plumbing",
+                "image": "/service3.webp",
+                "title": "Emergency Plumbing"
+              },
+              {
+                "id": "water-heater-services",
+                "slug": "water-heater-services",
+                "href": "/service/water-heater-services",
+                "image": "/service4.webp",
+                "title": "Water Heater Services"
+              },
+              {
+                "id": "pipe-replacement",
+                "slug": "pipe-replacement",
+                "href": "/service/pipe-replacement",
+                "image": "/service1.webp",
+                "title": "Pipe Replacement & Repiping"
+              },
+              {
+                "id": "bathroom-plumbing",
+                "slug": "bathroom-plumbing",
+                "href": "/service/bathroom-plumbing",
+                "image": "/service2.webp",
+                "title": "Bathroom Plumbing Solutions"
+              },
+              {
+                "id": "kitchen-plumbing",
+                "slug": "kitchen-plumbing",
+                "href": "/service/kitchen-plumbing",
+                "image": "/service3.webp",
+                "title": "Kitchen Plumbing Services"
+              },
+              {
+                "id": "sewer-line-repair",
+                "slug": "sewer-line-repair",
+                "href": "/service/sewer-line-repair",
+                "image": "/service4.webp",
+                "title": "Sewer Line Inspection & Repair"
+              }
+            ],
+            "breadcrumb": {
+              "image": "/banner.webp",
+              "home": {
+                "label": "Home",
+                "href": "/"
+              },
+              "title": {
+                "normal": "Our",
+                "highlighted": "Services"
+              },
+              "current": "Our Services"
+            },
+            "viewAll": {
+              "label": "View All Services",
+              "href": "/service"
+            }
+          }
+        }
+      },
+      "ServiceDetails": {
+        "variants": {
+          "HomeServiceServiceDetails1": {
+            "pages": [
+              {
+                "slug": "leak-detection-repair",
+                "breadcrumb": {
+                  "title": "Leak Detection & Repair",
+                  "current": "Service Details",
+                  "home": {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  "parent": {
+                    "label": "Our Services",
+                    "href": "/service"
+                  },
+                  "image": "/banner.webp"
+                },
+                "eyebrow": "Our Services",
+                "intro": "Detect hidden leaks and get them fixed with precision. We use advanced tools to find the source and recommend lasting repairs.",
+                "sections": [
+                  {
+                    "eyebrow": "Protect Your Property",
+                    "title": "Stop Leaks, Save Water",
+                    "paragraphs": [
+                      "Even a small leak can lead to wasted water, damaged surfaces, and costly repairs if it goes unnoticed.",
+                      "Our technicians inspect the system carefully, explain what they find, and help you choose a practical repair."
+                    ],
+                    "points": [],
+                    "image": "/about.webp",
+                    "imageAlt": "Plumber inspecting pipework beneath a sink",
+                    "imageSide": "left"
+                  },
+                  {
+                    "eyebrow": "What We Do",
+                    "title": "Our Leak Detection & Repair Services",
+                    "paragraphs": [
+                      "From fixture leaks to hard-to-find pipe issues, we focus on locating the source before recommending work."
+                    ],
+                    "points": [
+                      "Advanced leak detection",
+                      "Pipe fitting and repair",
+                      "Bathroom and kitchen leaks",
+                      "Water line repairs",
+                      "Preventive maintenance"
+                    ],
+                    "image": "/service2.webp",
+                    "imageAlt": "Close-up of a plumbing connection being repaired",
+                    "imageSide": "right"
+                  },
+                  {
+                    "eyebrow": "Dependable Work",
+                    "title": "Reliable Solutions for a Leak-Free Home",
+                    "paragraphs": [
+                      "We explain the repair, protect the surrounding area, and check our work before wrapping up.",
+                      "If you notice a sudden leak, shut off the nearest water supply when safe and contact our team."
+                    ],
+                    "points": [],
+                    "image": "/service3.webp",
+                    "imageAlt": "Technician completing a home plumbing repair",
+                    "imageSide": "left"
+                  }
+                ]
+              },
+              {
+                "slug": "drain-cleaning",
+                "breadcrumb": {
+                  "title": "Professional Drain Cleaning",
+                  "current": "Service Details",
+                  "home": {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  "parent": {
+                    "label": "Our Services",
+                    "href": "/service"
+                  },
+                  "image": "/banner.webp"
+                },
+                "eyebrow": "Drain Care",
+                "intro": "Restore clear flow with professional drain cleaning for sinks, showers, floor drains, and main lines.",
+                "sections": [
+                  {
+                    "eyebrow": "Clear the Blockage",
+                    "title": "Get Water Moving Again",
+                    "paragraphs": [
+                      "Slow drains and recurring clogs can disrupt daily routines and may point to buildup farther down the line.",
+                      "We assess the symptoms and use a suitable cleaning approach for the pipe and obstruction."
+                    ],
+                    "points": [],
+                    "image": "/about2.webp",
+                    "imageAlt": "Plumber checking a drain connection",
+                    "imageSide": "left"
+                  },
+                  {
+                    "eyebrow": "Our Drain Services",
+                    "title": "A Thorough Clean for Every Fixture",
+                    "paragraphs": [
+                      "Our drain service targets common sources of buildup and checks for signs of a deeper blockage."
+                    ],
+                    "points": [
+                      "Sink and shower drain clearing",
+                      "Grease and soap buildup removal",
+                      "Main line blockage assessment",
+                      "Drain odor troubleshooting",
+                      "Preventive drain advice"
+                    ],
+                    "image": "/service3.webp",
+                    "imageAlt": "Technician working on a home drain",
+                    "imageSide": "right"
+                  },
+                  {
+                    "eyebrow": "Prevent Repeat Clogs",
+                    "title": "Keep Your Drains Flowing",
+                    "paragraphs": [
+                      "Simple changes such as using strainers and keeping grease out of sinks can reduce future buildup.",
+                      "If the same drain keeps slowing down, we can investigate the cause and recommend next steps."
+                    ],
+                    "points": [],
+                    "image": "/service1.webp",
+                    "imageAlt": "Clean kitchen plumbing fixture",
+                    "imageSide": "left"
+                  }
+                ]
+              },
+              {
+                "slug": "emergency-plumbing",
+                "breadcrumb": {
+                  "title": "Emergency Plumbing",
+                  "current": "Service Details",
+                  "home": {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  "parent": {
+                    "label": "Our Services",
+                    "href": "/service"
+                  },
+                  "image": "/banner.webp"
+                },
+                "eyebrow": "24/7 Emergency Support",
+                "intro": "When a plumbing problem cannot wait, our response team helps assess the situation and limit further disruption.",
+                "sections": [
+                  {
+                    "eyebrow": "Rapid Response",
+                    "title": "Help When You Need It Most",
+                    "paragraphs": [
+                      "Burst pipes, active leaks, and sudden backups can create immediate risks for your home.",
+                      "Our team will help you understand what to do while a technician is arranged."
+                    ],
+                    "points": [],
+                    "image": "/about2.webp",
+                    "imageAlt": "Plumber responding to a repair call",
+                    "imageSide": "left"
+                  },
+                  {
+                    "eyebrow": "Emergency Repairs",
+                    "title": "Assess, Stabilize, Repair",
+                    "paragraphs": [
+                      "We identify the source of the issue, take practical steps to stabilize it, and explain the repair options."
+                    ],
+                    "points": [
+                      "Urgent leak response",
+                      "Burst and damaged pipe repairs",
+                      "Overflow and backup assessment",
+                      "Fixture and supply line failures",
+                      "Clear next-step recommendations"
+                    ],
+                    "image": "/service1.webp",
+                    "imageAlt": "Technician repairing an urgent plumbing issue",
+                    "imageSide": "right"
+                  },
+                  {
+                    "eyebrow": "Protect Your Home",
+                    "title": "Reduce Damage and Restore Service",
+                    "paragraphs": [
+                      "If safe, turn off the nearest fixture valve or main water supply and move valuables away from the affected area.",
+                      "Once the immediate problem is controlled, we can discuss any follow-up work needed."
+                    ],
+                    "points": [],
+                    "image": "/service4.webp",
+                    "imageAlt": "Plumbing equipment being checked after a repair",
+                    "imageSide": "left"
+                  }
+                ]
+              },
+              {
+                "slug": "water-heater-services",
+                "breadcrumb": {
+                  "title": "Water Heater Services",
+                  "current": "Service Details",
+                  "home": {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  "parent": {
+                    "label": "Our Services",
+                    "href": "/service"
+                  },
+                  "image": "/banner.webp"
+                },
+                "eyebrow": "Hot Water Solutions",
+                "intro": "Keep hot water dependable with water heater troubleshooting, repair, maintenance, and installation support.",
+                "sections": [
+                  {
+                    "eyebrow": "Comfort at Home",
+                    "title": "Reliable Hot Water, Every Day",
+                    "paragraphs": [
+                      "Temperature changes, unusual noises, or leaks around a heater can signal that it needs attention.",
+                      "We inspect the system and explain whether a repair, maintenance visit, or replacement is the best next step."
+                    ],
+                    "points": [],
+                    "image": "/service4.webp",
+                    "imageAlt": "Water heater service equipment",
+                    "imageSide": "left"
+                  },
+                  {
+                    "eyebrow": "Water Heater Services",
+                    "title": "Service for Your System",
+                    "paragraphs": [
+                      "Our technicians work with homeowners to address common water heater concerns and plan suitable upgrades."
+                    ],
+                    "points": [
+                      "Water heater diagnostics",
+                      "Repair and maintenance",
+                      "New unit installation",
+                      "System replacement planning",
+                      "Performance and safety checks"
+                    ],
+                    "image": "/process.webp",
+                    "imageAlt": "Technician inspecting a home utility system",
+                    "imageSide": "right"
+                  },
+                  {
+                    "eyebrow": "Plan with Confidence",
+                    "title": "Choose the Right Next Step",
+                    "paragraphs": [
+                      "System age, household demand, and the cost of repairs all matter when deciding whether to replace a heater.",
+                      "We provide clear recommendations so you can make an informed decision for your home."
+                    ],
+                    "points": [],
+                    "image": "/service2.webp",
+                    "imageAlt": "Plumber checking a water line",
+                    "imageSide": "left"
+                  }
+                ]
+              },
+              {
+                "slug": "pipe-replacement",
+                "breadcrumb": {
+                  "title": "Pipe Replacement & Repiping",
+                  "current": "Service Details",
+                  "home": {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  "parent": {
+                    "label": "Our Services",
+                    "href": "/service"
+                  },
+                  "image": "/banner.webp"
+                },
+                "eyebrow": "Pipe Fitting",
+                "intro": "Replace damaged or aging pipework with a carefully planned solution built around your property's plumbing system.",
+                "sections": [
+                  {
+                    "eyebrow": "Long-Term Reliability",
+                    "title": "Replace Problem Pipework",
+                    "paragraphs": [
+                      "Recurring leaks, corrosion, and poor flow can mean a pipe section needs more than a temporary repair.",
+                      "We inspect the affected area and outline the scope before replacement work begins."
+                    ],
+                    "points": [],
+                    "image": "/service1.webp",
+                    "imageAlt": "Pipe fitting repair in progress",
+                    "imageSide": "left"
+                  },
+                  {
+                    "eyebrow": "Our Pipe Services",
+                    "title": "Careful Fitting and Repiping",
+                    "paragraphs": [
+                      "Our team works on individual pipe sections as well as larger repiping projects, with attention to clean connections."
+                    ],
+                    "points": [
+                      "Leaking pipe replacement",
+                      "Pipe fitting and rerouting",
+                      "Hot and cold water lines",
+                      "Fixture supply connections",
+                      "System condition assessments"
+                    ],
+                    "image": "/process.webp",
+                    "imageAlt": "Technician installing plumbing pipework",
+                    "imageSide": "right"
+                  },
+                  {
+                    "eyebrow": "Clear Project Planning",
+                    "title": "Know What the Work Involves",
+                    "paragraphs": [
+                      "Before work starts, we explain access needs, expected steps, and the areas that may be affected.",
+                      "After installation, we check the connections and leave the work area tidy."
+                    ],
+                    "points": [],
+                    "image": "/about.webp",
+                    "imageAlt": "Plumber reviewing pipework beneath a sink",
+                    "imageSide": "left"
+                  }
+                ]
+              },
+              {
+                "slug": "bathroom-plumbing",
+                "breadcrumb": {
+                  "title": "Bathroom Plumbing Solutions",
+                  "current": "Service Details",
+                  "home": {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  "parent": {
+                    "label": "Our Services",
+                    "href": "/service"
+                  },
+                  "image": "/banner.webp"
+                },
+                "eyebrow": "Bathroom Plumbing",
+                "intro": "From dripping faucets to fixture upgrades, get dependable plumbing support for bathrooms of every size.",
+                "sections": [
+                  {
+                    "eyebrow": "Everyday Fixtures",
+                    "title": "A Better-Working Bathroom",
+                    "paragraphs": [
+                      "Leaks, running toilets, and slow drains can waste water and interrupt your routine.",
+                      "We check the fixture and its connections to find the cause and recommend an appropriate repair."
+                    ],
+                    "points": [],
+                    "image": "/service2.webp",
+                    "imageAlt": "Bathroom plumbing fixture and pipework",
+                    "imageSide": "left"
+                  },
+                  {
+                    "eyebrow": "Bathroom Services",
+                    "title": "Repairs and Installations",
+                    "paragraphs": [
+                      "We handle common bathroom plumbing repairs and help plan fixture replacements or improvements."
+                    ],
+                    "points": [
+                      "Faucet and shower repairs",
+                      "Toilet troubleshooting",
+                      "Drain clearing",
+                      "Fixture installation",
+                      "Leak and supply line repairs"
+                    ],
+                    "image": "/about2.webp",
+                    "imageAlt": "Plumbing professional checking a bathroom water line",
+                    "imageSide": "right"
+                  },
+                  {
+                    "eyebrow": "Thoughtful Work",
+                    "title": "Care for Your Home",
+                    "paragraphs": [
+                      "We protect nearby surfaces, communicate throughout the visit, and test fixtures after the work is complete.",
+                      "For renovations, involve a plumber early to coordinate fixture locations and connections."
+                    ],
+                    "points": [],
+                    "image": "/service4.webp",
+                    "imageAlt": "Plumbing fixture ready for installation",
+                    "imageSide": "left"
+                  }
+                ]
+              },
+              {
+                "slug": "kitchen-plumbing",
+                "breadcrumb": {
+                  "title": "Kitchen Plumbing Services",
+                  "current": "Service Details",
+                  "home": {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  "parent": {
+                    "label": "Our Services",
+                    "href": "/service"
+                  },
+                  "image": "/banner.webp"
+                },
+                "eyebrow": "Kitchen Plumbing",
+                "intro": "Keep the busiest water fixtures in your home working with kitchen sink, faucet, disposal, and pipe services.",
+                "sections": [
+                  {
+                    "eyebrow": "Kitchen Essentials",
+                    "title": "Reliable Connections Behind the Sink",
+                    "paragraphs": [
+                      "A dripping faucet, blocked sink, or loose supply connection can quickly become a daily frustration.",
+                      "Our technicians check the fixture and pipework to find a reliable way forward."
+                    ],
+                    "points": [],
+                    "image": "/about.webp",
+                    "imageAlt": "Kitchen sink plumbing being inspected",
+                    "imageSide": "left"
+                  },
+                  {
+                    "eyebrow": "Kitchen Services",
+                    "title": "Repairs for Your Kitchen",
+                    "paragraphs": [
+                      "We provide practical repairs and installations for kitchen plumbing fixtures and connections."
+                    ],
+                    "points": [
+                      "Faucet repair and installation",
+                      "Sink and drain clearing",
+                      "Supply line replacement",
+                      "Leak detection beneath cabinets",
+                      "Dishwasher connection checks"
+                    ],
+                    "image": "/service3.webp",
+                    "imageAlt": "Technician working on kitchen pipe connections",
+                    "imageSide": "right"
+                  },
+                  {
+                    "eyebrow": "Clean Finish",
+                    "title": "Tested Before We Leave",
+                    "paragraphs": [
+                      "We check water flow and connections after the job and clean up the work area.",
+                      "If you are planning a kitchen update, we can help coordinate plumbing work with the installation schedule."
+                    ],
+                    "points": [],
+                    "image": "/service1.webp",
+                    "imageAlt": "Kitchen plumbing fixture after servicing",
+                    "imageSide": "left"
+                  }
+                ]
+              },
+              {
+                "slug": "sewer-line-repair",
+                "breadcrumb": {
+                  "title": "Sewer Line Inspection & Repair",
+                  "current": "Service Details",
+                  "home": {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  "parent": {
+                    "label": "Our Services",
+                    "href": "/service"
+                  },
+                  "image": "/banner.webp"
+                },
+                "eyebrow": "Sewer Line Services",
+                "intro": "Get a careful assessment for recurring backups, slow drains throughout the property, and suspected sewer line damage.",
+                "sections": [
+                  {
+                    "eyebrow": "Find the Source",
+                    "title": "Understand Sewer Line Problems",
+                    "paragraphs": [
+                      "Several slow fixtures, persistent odors, or repeated backups can indicate a problem in a shared drain or sewer line.",
+                      "We assess the symptoms and determine what inspection or repair is appropriate."
+                    ],
+                    "points": [],
+                    "image": "/service4.webp",
+                    "imageAlt": "Plumbing professional inspecting a sewer line",
+                    "imageSide": "left"
+                  },
+                  {
+                    "eyebrow": "Sewer Line Support",
+                    "title": "Inspection, Clearing, and Repair",
+                    "paragraphs": [
+                      "The repair plan depends on the location and condition of the line, so we explain the findings before work begins."
+                    ],
+                    "points": [
+                      "Sewer line inspection",
+                      "Blockage and backup assessment",
+                      "Drain line clearing",
+                      "Pipe damage repair planning",
+                      "Preventive recommendations"
+                    ],
+                    "image": "/service2.webp",
+                    "imageAlt": "Drain line equipment during inspection",
+                    "imageSide": "right"
+                  },
+                  {
+                    "eyebrow": "Protect Your Property",
+                    "title": "A Clear Plan for Lasting Flow",
+                    "paragraphs": [
+                      "Addressing recurring issues early can help limit disruption and prevent avoidable damage.",
+                      "Our team reviews the options with you and provides a clear estimate for the recommended work."
+                    ],
+                    "points": [],
+                    "image": "/about2.webp",
+                    "imageAlt": "Technician checking plumbing equipment",
+                    "imageSide": "left"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "Testimonial": {
+        "variants": {
+          "HomeServiceTestimonial1": {
+            "eyebrow": "Client Testimonials",
+            "title": {
+              "normal": "What Our Clients",
+              "highlighted": "Say"
+            },
+            "description": "See why homeowners and businesses trust our team for fast, dependable plumbing. Read real stories from customers who count on us.",
+            "trust": {
+              "avatarImages": [
+                "/people/testimonial-1.webp",
+                "/people/testimonial-2.webp",
+                "/people/testimonial-3.webp"
+              ],
+              "rating": 5,
+              "ratingLabel": "4.8/5 Rating",
+              "text": "Trusted by more than 25,000+ clients"
+            },
+            "testimonialItems": [
+              {
+                "id": 1,
+                "name": "Daniel Karin R.",
+                "role": "Homeowner",
+                "image": "/testimonial.webp",
+                "quote": "Prompt, professional, and budget-friendly! They repaired a major leakage quickly and checked back to make sure everything was working flawlessly.",
+                "stars": 5
+              },
+              {
+                "id": 2,
+                "name": "Sarah Mitchell",
+                "role": "Cafe Owner",
+                "image": "/people/testimonial-2.webp",
+                "quote": "When our kitchen drain backed up right before rush hour, their crew arrived fast, cleared the blockage cleanly, and kept downtime to a minimum.",
+                "stars": 5
+              },
+              {
+                "id": 3,
+                "name": "Michael Bennett",
+                "role": "Property Manager",
+                "image": "/people/testimonial-3.webp",
+                "quote": "Clear upfront pricing, neat workmanship, and dependable scheduling across all our rental units. Easily our go-to plumbing team.",
+                "stars": 5
+              },
+              {
+                "id": 4,
+                "name": "Emily Rodriguez",
+                "role": "Homeowner",
+                "image": "/people/testimonial-4.webp",
+                "quote": "The technician explained everything clearly and fixed our water heater the same day. Super friendly service and no surprise charges at all.",
+                "stars": 5
+              },
+              {
+                "id": 5,
+                "name": "James Carter",
+                "role": "Office Manager",
+                "image": "/people/testimonial-5.webp",
+                "quote": "We had a stubborn pipe issue in our office washroom. PlumbinX handled it professionally and left the place spotless after the work.",
+                "stars": 5
+              },
+              {
+                "id": 6,
+                "name": "Olivia Harper",
+                "role": "Restaurant Owner",
+                "image": "/people/testimonial-6.webp",
+                "quote": "Reliable, fast, and honest. They helped us with an emergency leak and saved us from a much bigger problem. Highly recommended.",
+                "stars": 5
+              }
+            ],
+            "breadcrumb": {
+              "image": "/banner.webp",
+              "home": {
+                "label": "Home",
+                "href": "/"
+              },
+              "title": {
+                "normal": "Client",
+                "highlighted": "Testimonials"
+              },
+              "current": "Testimonials"
+            }
+          }
+        }
+      },
+      "Blog": {
+        "variants": {
+          "HomeServiceBlog1": {
+            "eyebrow": "From Our Blog",
+            "title": {
+              "normal": "Plumbing Tips",
+              "highlighted": "& Insights"
+            },
+            "description": "Explore practical plumbing advice, maintenance guides, and expert tips. Find simple ways to protect your home and avoid costly repairs.",
+            "posts": [
+              {
+                "id": 1,
+                "slug": "blogs/5-common-plumbing-issues-and-how-to-spot-them-early",
+                "image": "/blog1.webp",
+                "title": "Spot Plumbing Issues Early",
+                "buttonLabel": "Read More",
+                "excerpt": "Small leaks and slow drains turn costly fast. Know the early signs and when to call a pro."
+              },
+              {
+                "id": 2,
+                "slug": "blogs/why-regular-drain-cleaning-saves-you-money-long-term",
+                "image": "/blog2.webp",
+                "title": "Why Drain Cleaning Saves Money",
+                "buttonLabel": "Read More",
+                "excerpt": "Routine cleaning prevents clogs, odors, and pipe damage, saving you money and stress."
+              },
+              {
+                "id": 3,
+                "slug": "blogs/how-to-choose-the-right-water-heater-for-your-home",
+                "image": "/blog3.webp",
+                "title": "Choose the Right Water Heater",
+                "buttonLabel": "Read More",
+                "excerpt": "Match your heater to home size, usage, and budget. This guide covers the key options."
+              },
+              {
+                "id": 4,
+                "slug": "blogs/signs-you-need-emergency-plumbing-service",
+                "image": "/blog4.webp",
+                "title": "Signs You Need Emergency Help",
+                "buttonLabel": "Read More",
+                "excerpt": "Burst pipes, backups, and sudden leaks need fast action. Here are the signs to call now."
+              },
+              {
+                "id": 5,
+                "slug": "blogs/simple-tips-to-prevent-clogged-drains",
+                "image": "/blog1.webp",
+                "title": "Prevent Clogged Drains Easily",
+                "buttonLabel": "Read More",
+                "excerpt": "Clogged drains are common but preventable. Daily habits keep sinks and showers flowing."
+              },
+              {
+                "id": 6,
+                "slug": "blogs/benefits-of-upgrading-old-plumbing-pipes",
+                "image": "/blog2.webp",
+                "title": "Benefits of Upgrading Old Pipes",
+                "buttonLabel": "Read More",
+                "excerpt": "Old pipes cause leaks, low pressure, and water issues. Learn when an upgrade helps."
+              },
+              {
+                "id": 7,
+                "slug": "blogs/how-to-maintain-your-water-heater-year-round",
+                "image": "/blog3.webp",
+                "title": "Maintain Your Water Heater",
+                "buttonLabel": "Read More",
+                "excerpt": "Regular maintenance boosts performance and lifespan. Avoid cold showers and breakdowns."
+              }
+            ],
+            "breadcrumb": {
+              "image": "/banner.webp",
+              "home": {
+                "label": "Home",
+                "href": "/"
+              },
+              "title": {
+                "normal": "Our",
+                "highlighted": "Blogs"
+              },
+              "current": "Blogs"
+            },
+            "viewAll": {
+              "label": "View All Blogs",
+              "href": "/blog"
+            }
+          }
+        }
+      },
+      "BlogDetails": {
+        "variants": {
+          "HomeServiceBlogDetails1": {
+            "articles": [
+              {
+                "slug": "5-common-plumbing-issues-and-how-to-spot-them-early",
+                "breadcrumb": {
+                  "title": "5 Common Plumbing Issues and How to Spot Them Early",
+                  "current": "Blog Details",
+                  "home": {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  "parent": {
+                    "label": "Blogs",
+                    "href": "/blog"
+                  },
+                  "image": "/banner.webp"
+                },
+                "category": "Plumbing Tips",
+                "publishedAt": "May 24, 2025",
+                "readTime": "5 min read",
+                "heroImage": "/blog1.webp",
+                "heroAlt": "A kitchen faucet running water into a sink",
+                "title": "5 Common Plumbing Issues and How to Spot Them Early",
+                "intro": "Small plumbing changes can be early warnings. Knowing what to look for helps you act before a minor inconvenience becomes a costly repair.",
+                "sections": [
+                  {
+                    "heading": "1. Leaky Faucets",
+                    "paragraphs": [
+                      "A faucet that keeps dripping may have a worn washer, cartridge, or seal. The sound is easy to ignore, but the wasted water adds up over time.",
+                      "Check for moisture around the handle and base. If tightening the handle does not stop the drip, arrange an inspection."
+                    ],
+                    "image": "/service1.webp",
+                    "imageAlt": "Close-up of a faucet and plumbing connection"
+                  },
+                  {
+                    "heading": "2. Slow Drains",
+                    "paragraphs": [
+                      "Water that drains slowly often points to a buildup of hair, soap, grease, or other debris in the pipe.",
+                      "If several drains slow down at once or the problem returns quickly, a plumber can check deeper in the line."
+                    ],
+                    "image": "/service2.webp",
+                    "imageAlt": "Drain fitting being inspected by a plumber"
+                  },
+                  {
+                    "heading": "3. Low Water Pressure",
+                    "paragraphs": [
+                      "A sudden drop in pressure can come from a clogged fixture, a leak, or a supply issue. Compare more than one tap to narrow down where it is happening.",
+                      "Call for help if pressure changes across the home or you notice damp spots, discolored water, or unusual sounds."
+                    ],
+                    "image": "/about2.webp",
+                    "imageAlt": "Plumber checking a pipe connection"
+                  },
+                  {
+                    "heading": "4. Running Toilets",
+                    "paragraphs": [
+                      "A toilet that continues to refill may have a worn flapper or a problem with its fill valve.",
+                      "A quick inspection can identify the faulty part and prevent unnecessary water use."
+                    ],
+                    "image": "/service4.webp",
+                    "imageAlt": "Toilet plumbing components being serviced"
+                  }
+                ]
+              },
+              {
+                "slug": "why-regular-drain-cleaning-saves-you-money-long-term",
+                "breadcrumb": {
+                  "title": "Why Regular Drain Cleaning Saves You Money Long-Term",
+                  "current": "Blog Details",
+                  "home": {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  "parent": {
+                    "label": "Blogs",
+                    "href": "/blog"
+                  },
+                  "image": "/banner.webp"
+                },
+                "category": "Drain Care",
+                "publishedAt": "June 12, 2025",
+                "readTime": "4 min read",
+                "heroImage": "/blog2.webp",
+                "heroAlt": "Plumbing tools arranged beside a sink drain",
+                "title": "Why Regular Drain Cleaning Saves You Money Long-Term",
+                "intro": "Routine drain care helps prevent stubborn blockages, unpleasant odors, and avoidable disruption. A few simple habits can keep water moving freely.",
+                "sections": [
+                  {
+                    "heading": "Catch Buildup Before It Becomes a Blockage",
+                    "paragraphs": [
+                      "Grease, soap residue, and hair collect gradually inside drain lines. Early cleaning can clear that buildup before it stops water flow.",
+                      "Use drain strainers and dispose of cooking grease in the trash instead of washing it down the sink."
+                    ],
+                    "image": "/service2.webp",
+                    "imageAlt": "Drain line and plumbing tools"
+                  },
+                  {
+                    "heading": "Avoid Harsh, Repeated Chemical Treatments",
+                    "paragraphs": [
+                      "Chemical drain cleaners may not remove the full obstruction and repeated use can be hard on some pipes.",
+                      "If a clog keeps returning, a plumber can identify the cause and choose a suitable cleaning method."
+                    ],
+                    "image": "/about.webp",
+                    "imageAlt": "Technician checking plumbing beneath a sink"
+                  },
+                  {
+                    "heading": "Know When to Call a Professional",
+                    "paragraphs": [
+                      "Multiple slow drains, gurgling sounds, or wastewater coming back through a fixture can signal a larger line issue.",
+                      "Prompt attention helps limit water damage and gets the system back to normal sooner."
+                    ],
+                    "image": "/service3.webp",
+                    "imageAlt": "Plumber working on a drain system"
+                  }
+                ]
+              },
+              {
+                "slug": "how-to-choose-the-right-water-heater-for-your-home",
+                "breadcrumb": {
+                  "title": "How to Choose the Right Water Heater for Your Home",
+                  "current": "Blog Details",
+                  "home": {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  "parent": {
+                    "label": "Blogs",
+                    "href": "/blog"
+                  },
+                  "image": "/banner.webp"
+                },
+                "category": "Water Heaters",
+                "publishedAt": "July 03, 2025",
+                "readTime": "6 min read",
+                "heroImage": "/blog3.webp",
+                "heroAlt": "Water heater equipment installed in a home",
+                "title": "How to Choose the Right Water Heater for Your Home",
+                "intro": "The right water heater depends on household size, hot-water habits, available space, and energy source. Compare those needs before choosing a system.",
+                "sections": [
+                  {
+                    "heading": "Start With Household Demand",
+                    "paragraphs": [
+                      "Think about how many people use hot water at the same time and which fixtures are used most often.",
+                      "A correctly sized system balances comfort with efficient operation."
+                    ],
+                    "image": "/service4.webp",
+                    "imageAlt": "Water heater service equipment"
+                  },
+                  {
+                    "heading": "Compare System Types and Energy Sources",
+                    "paragraphs": [
+                      "Storage and tankless systems work differently, and each home has different installation requirements.",
+                      "A licensed plumber can compare available fuel sources, venting, capacity, and maintenance needs."
+                    ],
+                    "image": "/process.webp",
+                    "imageAlt": "Technician inspecting a home system"
+                  },
+                  {
+                    "heading": "Plan for Installation and Ongoing Care",
+                    "paragraphs": [
+                      "Consider the installation space, access for future maintenance, and the manufacturer's service guidance.",
+                      "A professional assessment can help you choose a system that fits your home and budget."
+                    ],
+                    "image": "/about2.webp",
+                    "imageAlt": "Plumbing professional inspecting a water system"
+                  }
+                ]
+              },
+              {
+                "slug": "signs-you-need-emergency-plumbing-service",
+                "breadcrumb": {
+                  "title": "Signs You Need Emergency Plumbing Service",
+                  "current": "Blog Details",
+                  "home": {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  "parent": {
+                    "label": "Blogs",
+                    "href": "/blog"
+                  },
+                  "image": "/banner.webp"
+                },
+                "category": "Emergency Plumbing",
+                "publishedAt": "August 18, 2025",
+                "readTime": "4 min read",
+                "heroImage": "/blog4.webp",
+                "heroAlt": "Plumber responding to a plumbing repair",
+                "title": "Signs You Need Emergency Plumbing Service",
+                "intro": "Some plumbing problems can quickly damage a home or interrupt essential services. These warning signs deserve prompt attention.",
+                "sections": [
+                  {
+                    "heading": "A Burst or Uncontrolled Leak",
+                    "paragraphs": [
+                      "Water spreading quickly from a pipe, fixture, or appliance connection can damage floors, walls, and belongings.",
+                      "If it is safe, shut off the nearest water supply and contact an emergency plumber."
+                    ],
+                    "image": "/service1.webp",
+                    "imageAlt": "Plumber repairing a leaking pipe"
+                  },
+                  {
+                    "heading": "Sewage or Wastewater Backing Up",
+                    "paragraphs": [
+                      "Wastewater returning through a drain can create a health concern and may point to a main line blockage.",
+                      "Avoid using affected fixtures and arrange professional help as soon as possible."
+                    ],
+                    "image": "/service2.webp",
+                    "imageAlt": "Drainage pipes being examined"
+                  },
+                  {
+                    "heading": "No Water or a Sudden System Failure",
+                    "paragraphs": [
+                      "A sudden loss of water or a major fixture failure can have several causes, including a supply problem or a damaged line.",
+                      "A technician can assess the system, identify the source, and explain the safest next steps."
+                    ],
+                    "image": "/service3.webp",
+                    "imageAlt": "Plumbing technician at a repair site"
+                  }
+                ]
+              },
+              {
+                "slug": "simple-tips-to-prevent-clogged-drains",
+                "breadcrumb": {
+                  "title": "Simple Tips to Prevent Clogged Drains",
+                  "current": "Blog Details",
+                  "home": {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  "parent": {
+                    "label": "Blogs",
+                    "href": "/blog"
+                  },
+                  "image": "/banner.webp"
+                },
+                "category": "Home Maintenance",
+                "publishedAt": "September 09, 2025",
+                "readTime": "3 min read",
+                "heroImage": "/blog1.webp",
+                "heroAlt": "Kitchen sink and faucet in a clean home",
+                "title": "Simple Tips to Prevent Clogged Drains",
+                "intro": "Good everyday habits can reduce drain buildup and help sinks, showers, and tubs keep flowing as they should.",
+                "sections": [
+                  {
+                    "heading": "Use a Drain Strainer",
+                    "paragraphs": [
+                      "A removable strainer catches food scraps and hair before they enter the pipe.",
+                      "Empty it often and rinse it clean so water can pass through freely."
+                    ],
+                    "image": "/service2.webp",
+                    "imageAlt": "Drain opening and plumbing fittings"
+                  },
+                  {
+                    "heading": "Keep Grease and Large Scraps Out",
+                    "paragraphs": [
+                      "Let cooking grease cool and place it in the trash rather than pouring it down the kitchen sink.",
+                      "Scrape plates into the bin before rinsing them."
+                    ],
+                    "image": "/about.webp",
+                    "imageAlt": "Kitchen sink plumbing"
+                  },
+                  {
+                    "heading": "Respond to Slow Drains Early",
+                    "paragraphs": [
+                      "A slow drain is often easier to address before it becomes fully blocked.",
+                      "If it keeps happening or affects several fixtures, ask a plumber to check the line."
+                    ],
+                    "image": "/service3.webp",
+                    "imageAlt": "Technician checking a drain"
+                  }
+                ]
+              },
+              {
+                "slug": "benefits-of-upgrading-old-plumbing-pipes",
+                "breadcrumb": {
+                  "title": "Benefits of Upgrading Old Plumbing Pipes",
+                  "current": "Blog Details",
+                  "home": {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  "parent": {
+                    "label": "Blogs",
+                    "href": "/blog"
+                  },
+                  "image": "/banner.webp"
+                },
+                "category": "Plumbing Upgrades",
+                "publishedAt": "October 14, 2025",
+                "readTime": "5 min read",
+                "heroImage": "/blog2.webp",
+                "heroAlt": "Plumbing pipework ready for inspection",
+                "title": "Benefits of Upgrading Old Plumbing Pipes",
+                "intro": "Aging pipes can cause recurring leaks, poor pressure, and water quality concerns. An inspection can show whether repair or replacement makes sense.",
+                "sections": [
+                  {
+                    "heading": "Reduce Recurring Leaks",
+                    "paragraphs": [
+                      "Repeated leaks in different areas may indicate that pipe materials or connections are nearing the end of their useful life.",
+                      "A plumber can assess the pipe condition and identify the sections that need attention."
+                    ],
+                    "image": "/service1.webp",
+                    "imageAlt": "Pipe fitting being inspected"
+                  },
+                  {
+                    "heading": "Improve Reliability and Flow",
+                    "paragraphs": [
+                      "Corrosion or mineral buildup can narrow pipes and affect water flow.",
+                      "An upgrade planned for the home's layout can improve reliability and make future maintenance easier."
+                    ],
+                    "image": "/process.webp",
+                    "imageAlt": "Technician working on plumbing pipework"
+                  },
+                  {
+                    "heading": "Get a Clear Replacement Plan",
+                    "paragraphs": [
+                      "A professional inspection helps determine the pipe material, condition, and scope of work before a project begins.",
+                      "Ask for a clear estimate and a phased approach if the replacement covers multiple areas."
+                    ],
+                    "image": "/service4.webp",
+                    "imageAlt": "Plumbing equipment during a replacement"
+                  }
+                ]
+              },
+              {
+                "slug": "how-to-maintain-your-water-heater-year-round",
+                "breadcrumb": {
+                  "title": "How to Maintain Your Water Heater Year-Round",
+                  "current": "Blog Details",
+                  "home": {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  "parent": {
+                    "label": "Blogs",
+                    "href": "/blog"
+                  },
+                  "image": "/banner.webp"
+                },
+                "category": "Water Heaters",
+                "publishedAt": "November 21, 2025",
+                "readTime": "4 min read",
+                "heroImage": "/blog3.webp",
+                "heroAlt": "Water heater system in a utility area",
+                "title": "How to Maintain Your Water Heater Year-Round",
+                "intro": "Regular checks can help a water heater operate reliably. Follow the manufacturer's guidance and ask a professional to handle technical maintenance.",
+                "sections": [
+                  {
+                    "heading": "Check for Changes in Performance",
+                    "paragraphs": [
+                      "Notice whether hot water runs out sooner, takes longer to arrive, or changes temperature unexpectedly.",
+                      "These changes can point to a maintenance need or a developing system issue."
+                    ],
+                    "image": "/service4.webp",
+                    "imageAlt": "Water heater equipment"
+                  },
+                  {
+                    "heading": "Keep the Area Clear and Dry",
+                    "paragraphs": [
+                      "Keep storage and clutter away from the heater and maintain the clearances recommended by its manufacturer.",
+                      "Look for visible moisture or corrosion around the connections and arrange an inspection if you find any."
+                    ],
+                    "image": "/about2.webp",
+                    "imageAlt": "Technician checking an equipment connection"
+                  },
+                  {
+                    "heading": "Schedule Professional Maintenance",
+                    "paragraphs": [
+                      "A licensed technician can review system operation and perform maintenance appropriate for the model.",
+                      "Keep the service record and follow the manufacturer's recommended maintenance schedule."
+                    ],
+                    "image": "/process.webp",
+                    "imageAlt": "Professional inspecting home equipment"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "CtaBanner": {
+        "variants": {
+          "HomeServiceCtaBanner1": {
+            "title": {
+              "normal": "Leaks, Clogs or Breakdowns?",
+              "highlighted": "We're Just a Call Away"
+            },
+            "description": "Book a licensed PlumbinX expert for fast, affordable and hassle-free plumbing at your home or business.",
+            "bgImageUrl": "/banner-bg.webp",
+            "buttons": [
+              {
+                "label": "Book a Plumber",
+                "href": "/enquiry",
+                "variant": "primary",
+                "icon": "arrow-up-right"
+              },
+              {
+                "label": "Call Now",
+                "href": "tel:+10000000",
+                "variant": "secondary",
+                "icon": "phone"
+              }
+            ]
+          }
+        }
+      },
+      "WhyChooseUs": {
+        "variants": {
+          "HomeServiceWhyChooseUs1": {
+            "breadcrumb": {
+              "image": "/banner.webp",
+              "home": {
+                "label": "Home",
+                "href": "/"
+              },
+              "title": {
+                "normal": "Why",
+                "highlighted": "Choose Us"
+              },
+              "current": "Why Choose Us"
+            },
+            "eyebrow": "Why Choose Us",
+            "title": {
+              "normal": "Why Homeowners",
+              "highlighted": "Trust Us"
+            },
+            "description": "We don't just fix pipes - we ensure comfort, reliability, and long-term performance for your home or business, with licensed plumbers and honest pricing.",
+            "features": [
+              {
+                "id": "certified-experts",
+                "title": "Certified Experts",
+                "description": "Skilled plumbers with verified certifications.",
+                "icon": "award",
+                "featured": true
+              },
+              {
+                "id": "quick-response",
+                "title": "Quick Response",
+                "description": "Fast doorstep service delivered within hours.",
+                "icon": "clock",
+                "featured": false
+              },
+              {
+                "id": "advanced-tools",
+                "title": "Advanced Tools",
+                "description": "Modern diagnostic tools for accurate repairs.",
+                "icon": "wrench",
+                "featured": false
+              },
+              {
+                "id": "affordable-pricing",
+                "title": "Affordable Pricing",
+                "description": "Transparent pricing, no hidden charges.",
+                "icon": "dollar",
+                "featured": false
+              }
+            ],
+            "media": {
+              "mainImage": "/about.webp",
+              "mainImageAlt": "Licensed plumber inspecting under-sink pipework",
+              "secondaryImage": "/about2.webp",
+              "secondaryImageAlt": "Friendly technician holding plumbing parts",
+              "badgeValue": "15+",
+              "badgeLabel": "Years of Plumbing Experience"
+            }
+          }
+        }
+      },
+      "StatsBar": {
+        "variants": {
+          "HomeServiceStatsBar1": {
+            "items": [
+              {
+                "id": 1,
+                "value": "95%",
+                "label": "Customer Satisfaction"
+              },
+              {
+                "id": 2,
+                "value": "1,000+",
+                "label": "Successful Calls Yearly"
+              },
+              {
+                "id": 3,
+                "value": "500+",
+                "label": "Homes Serviced Monthly"
+              },
+              {
+                "id": 4,
+                "value": "24/7",
+                "label": "Emergency Support"
+              }
+            ]
+          }
+        }
+      },
+      "MissionVision": {
+        "variants": {
+          "HomeServiceMissionVision1": {
+            "breadcrumb": {
+              "image": "/banner.webp",
+              "home": {
+                "label": "Home",
+                "href": "/"
+              },
+              "title": {
+                "normal": "Our Mission &",
+                "highlighted": "Vision"
+              },
+              "current": "Mission & Vision"
+            },
+            "eyebrow": "What Drives Plumbing",
+            "title": {
+              "normal": "Our Mission &",
+              "highlighted": "Vision"
+            },
+            "subtitle": "Dependable plumbing care built on trust, transparency and long-term comfort for every home and business.",
+            "cards": [
+              {
+                "id": "mission",
+                "number": "01",
+                "eyebrow": "Our Mission",
+                "theme": "light",
+                "icon": "compass",
+                "title": "Dependable Plumbing Care Without the Hassle",
+                "description": "Delivering prompt, transparent, and certified plumbing services that earn lasting trust in every household.",
+                "points": [
+                  "Dependable plumbing care without the hassle",
+                  "Customer-first service and clear communication",
+                  "Trained, licensed and insured plumbers"
+                ]
+              },
+              {
+                "id": "vision",
+                "number": "02",
+                "eyebrow": "Our Vision",
+                "theme": "dark",
+                "icon": "eye",
+                "title": "The Most Trusted Name in Everyday Plumbing",
+                "description": "At PlumbinX, we aim to set the benchmark for reliable plumbing and preventive care across every neighborhood.",
+                "points": [
+                  "Trusted partner for everyday home comfort",
+                  "Proactive maintenance for lasting performance",
+                  "Consistent quality across every plumbing job"
+                ]
+              }
+            ],
+            "coreValues": {
+              "image": "/process.webp",
+              "imageAlt": "Plumbing technician working on pipe installation",
+              "items": [
+                {
+                  "id": "integrity",
+                  "icon": "shield",
+                  "title": "Integrity",
+                  "description": "We do the job right, every time, and tell you the truth."
+                },
+                {
+                  "id": "reliability",
+                  "icon": "clock",
+                  "title": "Reliability",
+                  "description": "On time, every time, backed by a service warranty."
+                },
+                {
+                  "id": "care",
+                  "icon": "award",
+                  "title": "Care",
+                  "description": "We treat your home like our own, start to finish."
+                }
+              ]
+            }
+          }
+        }
+      },
+      "Faq": {
+        "variants": {
+          "HomeServiceFaq1": {
+            "breadcrumb": {
+              "image": "/banner.webp",
+              "home": {
+                "label": "Home",
+                "href": "/"
+              },
+              "title": {
+                "normal": "Everything You Need to",
+                "highlighted": "Know"
+              },
+              "current": "FAQs"
+            },
+            "eyebrow": "Got Questions?",
+            "title": {
+              "normal": "Everything You Need to",
+              "highlighted": "Know"
+            },
+            "subtitle": "Find quick answers to common plumbing questions about our services, booking and more.",
+            "media": {
+              "image": "/about2.webp",
+              "imageAlt": "Smiling plumber reviewing a service checklist with a clipboard",
+              "calloutTitle": "Still have questions?",
+              "calloutSubtitle": "Our team is ready to help 24/7",
+              "phoneLabel": "+1 0000 0000",
+              "phoneHref": "tel:+100000000"
+            },
+            "defaultOpenIndex": 0,
+            "items": [
+              {
+                "id": "emergency-services",
+                "question": "Do you provide emergency plumbing services?",
+                "answer": "Yes, we offer same-day and 24/7 emergency support for urgent issues like burst pipes and major leaks. Our team prioritizes safety-critical problems and reaches you as quickly as possible."
+              },
+              {
+                "id": "service-charges",
+                "question": "What are your service charges?",
+                "answer": "We provide transparent, upfront estimates before any repair begins, with clear diagnostic and labor details and zero hidden charges."
+              },
+              {
+                "id": "repair-warranty",
+                "question": "Do I get a warranty on repairs?",
+                "answer": "Yes, every qualifying repair and parts installation comes backed by our workmanship warranty so you can book with complete peace of mind."
+              },
+              {
+                "id": "book-plumber",
+                "question": "How can I book a plumber?",
+                "answer": "You can book online in just a few clicks, request a callback through our contact page, or call our 24/7 dispatch line directly for urgent assistance."
+              },
+              {
+                "id": "licensed-insured",
+                "question": "Are your plumbers licensed and insured?",
+                "answer": "Every technician on our team is background-checked, licensed, and fully insured to handle residential and commercial plumbing safely."
+              },
+              {
+                "id": "service-areas",
+                "question": "Which areas do you currently serve?",
+                "answer": "We serve homeowners and businesses across the metro area and surrounding neighborhoods—reach out with your ZIP code to confirm same-day availability."
+              }
+            ]
+          }
+        }
+      },
+      "WorkGallery": {
+        "variants": {
+          "HomeServiceWorkGallery1": {
+            "breadcrumb": {
+              "image": "/banner.webp",
+              "home": {
+                "label": "Home",
+                "href": "/"
+              },
+              "title": {
+                "normal": "Our Work",
+                "highlighted": "Gallery"
+              },
+              "current": "Gallery"
+            },
+            "eyebrow": "Our Work Showcase",
+            "title": {
+              "normal": "Our Work",
+              "highlighted": "Gallery"
+            },
+            "subtitle": "Real moments of certified plumbers delivering quality repairs and installations at every doorstep.",
+            "categories": [
+              "All Work",
+              "Leak Repair",
+              "Drain Cleaning",
+              "Water Heaters",
+              "Emergency",
+              "Pipe Fitting"
+            ],
+            "initialVisibleCount": 6,
+            "loadMoreLabel": "Load More Work",
+            "loadMoreHref": "/services",
+            "items": [
+              {
+                "id": "kitchen-pipe-leak-fix",
+                "title": "Kitchen Pipe Leak Fix",
+                "category": "Leak Repair",
+                "image": "/service1.webp",
+                "imageAlt": "Plumber inspecting and repairing a kitchen under-sink pipe leak",
+                "column": 0
+              },
+              {
+                "id": "professional-drain-cleaning",
+                "title": "Professional Drain Cleaning",
+                "category": "Drain Cleaning",
+                "image": "/service2.webp",
+                "imageAlt": "Technician clearing a stainless steel sink drain blockage",
+                "column": 1
+              },
+              {
+                "id": "water-heater-service",
+                "title": "Water Heater Service",
+                "category": "Water Heaters",
+                "image": "/service4.webp",
+                "imageAlt": "Technician servicing a wall-mounted water heater unit",
+                "column": 2
+              },
+              {
+                "id": "emergency-tap-repair",
+                "title": "Emergency Tap Repair",
+                "category": "Emergency",
+                "image": "/service3.webp",
+                "imageAlt": "Urgent repair on a leaking kitchen faucet",
+                "column": 1
+              },
+              {
+                "id": "pipe-replacement",
+                "title": "Pipe Replacement",
+                "category": "Pipe Fitting",
+                "image": "/process.webp",
+                "imageAlt": "Gloved hands fitting a vertical white plumbing pipe",
+                "column": 0
+              },
+              {
+                "id": "under-sink-inspection",
+                "title": "Under-sink Inspection",
+                "category": "Leak Repair",
+                "image": "/about.webp",
+                "imageAlt": "Plumber performing a detailed under-sink cabinet inspection",
+                "column": 1
+              },
+              {
+                "id": "bathroom-pipe-fitting",
+                "title": "Bathroom Pipe Fitting",
+                "category": "Pipe Fitting",
+                "image": "/banner2.webp",
+                "imageAlt": "Technician installing bathroom supply pipes with tools",
+                "column": 2
+              }
+            ]
+          }
+        }
+      },
+      "Team": {
+        "variants": {
+          "HomeServiceTeam1": {
+            "breadcrumb": {
+              "image": "/banner.webp",
+              "home": {
+                "label": "Home",
+                "href": "/"
+              },
+              "title": {
+                "normal": "The People Behind",
+                "highlighted": "Every Service"
+              },
+              "current": "Our Team"
+            },
+            "eyebrow": "Certified Specialists",
+            "title": {
+              "normal": "The People Behind",
+              "highlighted": "Every Service"
+            },
+            "subtitle": "From master plumbers to customer support coordinators, our team is vetted, certified, and ready to help.",
+            "featuredId": "james-wilson",
+            "members": [
+              {
+                "id": "james-wilson",
+                "name": "James Wilson",
+                "role": "Lead Plumbing Specialist",
+                "experience": "8 Years",
+                "location": "New York, USA",
+                "image": "/people/testimonial-1.webp",
+                "imageAlt": "James Wilson, Lead Plumbing Specialist",
+                "phone": "tel:+12125550148",
+                "socialUrl": "https://facebook.com",
+                "email": "mailto:james@example.com"
+              },
+              {
+                "id": "oliver-thompson",
+                "name": "Oliver Thompson",
+                "role": "Operations & Service Coordinator",
+                "experience": "7 Years",
+                "location": "London, UK",
+                "image": "/people/testimonial-2.webp",
+                "imageAlt": "Oliver Thompson, Operations and Service Coordinator",
+                "phone": "tel:+442079460192",
+                "socialUrl": "https://facebook.com",
+                "email": "mailto:oliver@example.com"
+              },
+              {
+                "id": "hiroshi-tanaka",
+                "name": "Hiroshi Tanaka",
+                "role": "Master Plumbing Technician",
+                "experience": "8 Years",
+                "location": "Tokyo, Japan",
+                "image": "/people/testimonial-3.webp",
+                "imageAlt": "Hiroshi Tanaka, Master Plumbing Technician",
+                "phone": "tel:+81355550184",
+                "socialUrl": "https://facebook.com",
+                "email": "mailto:hiroshi@example.com"
+              },
+              {
+                "id": "li-wei",
+                "name": "Li Wei",
+                "role": "Senior Pipe Fitter",
+                "experience": "10 Years",
+                "location": "Shanghai, China",
+                "image": "/people/testimonial-4.webp",
+                "imageAlt": "Li Wei, Senior Pipe Fitter",
+                "phone": "tel:+862155550139",
+                "socialUrl": "https://facebook.com",
+                "email": "mailto:liwei@example.com"
+              },
+              {
+                "id": "daniel-brown",
+                "name": "Daniel Brown",
+                "role": "Customer Support Lead",
+                "experience": "6 Years",
+                "location": "Melbourne, Australia",
+                "image": "/people/testimonial-5.webp",
+                "imageAlt": "Daniel Brown, Customer Support Lead",
+                "phone": "tel:+61390180177",
+                "socialUrl": "https://facebook.com",
+                "email": "mailto:daniel@example.com"
+              },
+              {
+                "id": "lucas-martin",
+                "name": "Lucas Martin",
+                "role": "Water Heater Expert",
+                "experience": "11 Years",
+                "location": "Toronto, Canada",
+                "image": "/people/testimonial-6.webp",
+                "imageAlt": "Lucas Martin, Water Heater Expert",
+                "phone": "tel:+14165550195",
+                "socialUrl": "https://facebook.com",
+                "email": "mailto:lucas@example.com"
+              },
+              {
+                "id": "sofia-ramirez",
+                "name": "Sofia Ramirez",
+                "role": "Drainage Systems Specialist",
+                "experience": "9 Years",
+                "location": "Madrid, Spain",
+                "image": "/people/testimonial-3.webp",
+                "imageAlt": "Sofia Ramirez, Drainage Systems Specialist",
+                "phone": "tel:+34915550110",
+                "socialUrl": "https://facebook.com",
+                "email": "mailto:sofia@example.com"
+              },
+              {
+                "id": "ethan-clarke",
+                "name": "Ethan Clarke",
+                "role": "Emergency Response Technician",
+                "experience": "5 Years",
+                "location": "Dublin, Ireland",
+                "image": "/people/testimonial-1.webp",
+                "imageAlt": "Ethan Clarke, Emergency Response Technician",
+                "phone": "tel:+35315550121",
+                "socialUrl": "https://facebook.com",
+                "email": "mailto:ethan@example.com"
+              }
+            ]
+          }
+        }
+      },
+      "TeamDetails": {
+        "variants": {
+          "HomeServiceTeamDetails1": {
+            "profiles": [
+              {
+                "id": "james-wilson",
+                "breadcrumb": {
+                  "title": "James Wilson",
+                  "current": "Team Details",
+                  "home": {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  "parent": {
+                    "label": "Our Team",
+                    "href": "/team"
+                  },
+                  "image": "/banner.webp"
+                },
+                "summary": "James brings eight years of hands-on plumbing experience to residential and commercial repairs. He is known for careful inspections, clear recommendations, and tidy work.",
+                "aboutTitle": "A steady hand on every job",
+                "aboutParagraphs": [
+                  "As Lead Plumbing Specialist, James coordinates field work and helps customers understand the cause of a plumbing issue before repairs begin.",
+                  "His approach combines practical diagnostics with dependable workmanship, so homeowners know what to expect at every step."
+                ],
+                "stats": [
+                  {
+                    "value": "8 Years",
+                    "label": "Experience"
+                  },
+                  {
+                    "value": "Lead",
+                    "label": "Team Role"
+                  },
+                  {
+                    "value": "New York",
+                    "label": "Based In"
+                  }
+                ]
+              },
+              {
+                "id": "oliver-thompson",
+                "breadcrumb": {
+                  "title": "Oliver Thompson",
+                  "current": "Team Details",
+                  "home": {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  "parent": {
+                    "label": "Our Team",
+                    "href": "/team"
+                  },
+                  "image": "/banner.webp"
+                },
+                "summary": "Oliver keeps service visits organized from the first booking through the final follow-up. His seven years in operations help customers get clear updates and practical appointment options.",
+                "aboutTitle": "Making every visit run smoothly",
+                "aboutParagraphs": [
+                  "Oliver coordinates schedules, service requests, and communication between customers and technicians.",
+                  "He focuses on making the process straightforward: timely updates, clear arrival windows, and the right specialist for each job."
+                ],
+                "stats": [
+                  {
+                    "value": "7 Years",
+                    "label": "Experience"
+                  },
+                  {
+                    "value": "Operations",
+                    "label": "Specialty"
+                  },
+                  {
+                    "value": "London",
+                    "label": "Based In"
+                  }
+                ]
+              },
+              {
+                "id": "hiroshi-tanaka",
+                "breadcrumb": {
+                  "title": "Hiroshi Tanaka",
+                  "current": "Team Details",
+                  "home": {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  "parent": {
+                    "label": "Our Team",
+                    "href": "/team"
+                  },
+                  "image": "/banner.webp"
+                },
+                "summary": "Hiroshi is a Master Plumbing Technician with eight years of experience diagnosing complex plumbing systems and completing precise repairs.",
+                "aboutTitle": "Precision from diagnosis to repair",
+                "aboutParagraphs": [
+                  "Hiroshi works across residential plumbing systems, using a methodical inspection process to identify the source of recurring problems.",
+                  "He values durable repairs, safe work practices, and explaining the available options in plain language."
+                ],
+                "stats": [
+                  {
+                    "value": "8 Years",
+                    "label": "Experience"
+                  },
+                  {
+                    "value": "Diagnostics",
+                    "label": "Specialty"
+                  },
+                  {
+                    "value": "Tokyo",
+                    "label": "Based In"
+                  }
+                ]
+              },
+              {
+                "id": "li-wei",
+                "breadcrumb": {
+                  "title": "Li Wei",
+                  "current": "Team Details",
+                  "home": {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  "parent": {
+                    "label": "Our Team",
+                    "href": "/team"
+                  },
+                  "image": "/banner.webp"
+                },
+                "summary": "Li has ten years of pipe-fitting experience, with a focus on reliable installations, careful material selection, and clean finishes.",
+                "aboutTitle": "Built around reliable pipework",
+                "aboutParagraphs": [
+                  "As Senior Pipe Fitter, Li handles pipe repairs, replacements, and installation work for a range of plumbing systems.",
+                  "Each project is planned around the property's needs, with attention to dependable connections and a neat work area."
+                ],
+                "stats": [
+                  {
+                    "value": "10 Years",
+                    "label": "Experience"
+                  },
+                  {
+                    "value": "Pipe Fitting",
+                    "label": "Specialty"
+                  },
+                  {
+                    "value": "Shanghai",
+                    "label": "Based In"
+                  }
+                ]
+              },
+              {
+                "id": "daniel-brown",
+                "breadcrumb": {
+                  "title": "Daniel Brown",
+                  "current": "Team Details",
+                  "home": {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  "parent": {
+                    "label": "Our Team",
+                    "href": "/team"
+                  },
+                  "image": "/banner.webp"
+                },
+                "summary": "Daniel helps customers get clear answers and the right support. With six years in customer service, he makes sure questions and follow-ups are handled with care.",
+                "aboutTitle": "Here to make support simple",
+                "aboutParagraphs": [
+                  "Daniel guides customers through service requests, appointment details, and follow-up questions.",
+                  "His priority is responsive communication and making sure every customer knows who to contact and what happens next."
+                ],
+                "stats": [
+                  {
+                    "value": "6 Years",
+                    "label": "Experience"
+                  },
+                  {
+                    "value": "Customer Care",
+                    "label": "Specialty"
+                  },
+                  {
+                    "value": "Melbourne",
+                    "label": "Based In"
+                  }
+                ]
+              },
+              {
+                "id": "lucas-martin",
+                "breadcrumb": {
+                  "title": "Lucas Martin",
+                  "current": "Team Details",
+                  "home": {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  "parent": {
+                    "label": "Our Team",
+                    "href": "/team"
+                  },
+                  "image": "/banner.webp"
+                },
+                "summary": "Lucas has eleven years of experience working with water heaters. He helps customers choose practical repairs and installations for their household needs.",
+                "aboutTitle": "Comfortable hot water, thoughtfully delivered",
+                "aboutParagraphs": [
+                  "Lucas specializes in water heater troubleshooting, maintenance, and replacement planning.",
+                  "He takes time to explain system options and helps customers understand how to keep equipment working efficiently."
+                ],
+                "stats": [
+                  {
+                    "value": "11 Years",
+                    "label": "Experience"
+                  },
+                  {
+                    "value": "Water Heaters",
+                    "label": "Specialty"
+                  },
+                  {
+                    "value": "Toronto",
+                    "label": "Based In"
+                  }
+                ]
+              },
+              {
+                "id": "sofia-ramirez",
+                "breadcrumb": {
+                  "title": "Sofia Ramirez",
+                  "current": "Team Details",
+                  "home": {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  "parent": {
+                    "label": "Our Team",
+                    "href": "/team"
+                  },
+                  "image": "/banner.webp"
+                },
+                "summary": "Sofia is a drainage systems specialist with nine years of experience clearing blockages and resolving recurring drainage concerns.",
+                "aboutTitle": "Helping drains flow freely",
+                "aboutParagraphs": [
+                  "Sofia investigates slow drains and drainage problems, then recommends a solution suited to the cause rather than just the symptom.",
+                  "Her work emphasizes careful diagnostics, preventive advice, and a clean, considerate service visit."
+                ],
+                "stats": [
+                  {
+                    "value": "9 Years",
+                    "label": "Experience"
+                  },
+                  {
+                    "value": "Drainage",
+                    "label": "Specialty"
+                  },
+                  {
+                    "value": "Madrid",
+                    "label": "Based In"
+                  }
+                ]
+              },
+              {
+                "id": "ethan-clarke",
+                "breadcrumb": {
+                  "title": "Ethan Clarke",
+                  "current": "Team Details",
+                  "home": {
+                    "label": "Home",
+                    "href": "/"
+                  },
+                  "parent": {
+                    "label": "Our Team",
+                    "href": "/team"
+                  },
+                  "image": "/banner.webp"
+                },
+                "summary": "Ethan supports urgent plumbing calls with five years of emergency response experience. He works to assess the issue quickly and help protect the property.",
+                "aboutTitle": "Ready when plumbing cannot wait",
+                "aboutParagraphs": [
+                  "As an Emergency Response Technician, Ethan handles urgent leaks, blockages, and other time-sensitive plumbing problems.",
+                  "He focuses first on safety and damage prevention, then communicates the next repair steps clearly."
+                ],
+                "stats": [
+                  {
+                    "value": "5 Years",
+                    "label": "Experience"
+                  },
+                  {
+                    "value": "Emergency",
+                    "label": "Specialty"
+                  },
+                  {
+                    "value": "Dublin",
+                    "label": "Based In"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      "Contact": {
+        "variants": {
+          "HomeServiceContact1": {
+            "breadcrumb": {
+              "image": "/banner.webp",
+              "home": {
+                "label": "Home",
+                "href": "/"
+              },
+              "title": {
+                "normal": "Get in Touch",
+                "highlighted": "with Us"
+              },
+              "current": "Contact Us"
+            },
+            "eyebrow": "Contact Us",
+            "title": {
+              "normal": "Get in Touch",
+              "highlighted": "with Us"
+            },
+            "description": "Have a question or need a plumber? Our friendly team is ready to help you day or night. Reach out and we’ll get back to you fast.",
+            "contactItems": [
+              {
+                "id": "phone",
+                "icon": "phone",
+                "label": "Phone",
+                "value": "+1 0000 0000",
+                "href": "tel:+100000000",
+                "featured": false
+              },
+              {
+                "id": "email",
+                "icon": "email",
+                "label": "Email",
+                "value": "info@plumbinx.com",
+                "href": "mailto:info@plumbinx.com",
+                "featured": false
+              },
+              {
+                "id": "address",
+                "icon": "address",
+                "label": "Address",
+                "value": "123 Pipe Street, New York, USA",
+                "href": "#location-map",
+                "featured": false
+              },
+              {
+                "id": "hours",
+                "icon": "clock",
+                "label": "Working Hours",
+                "value": "Mon - Sun: 24/7 Emergency Support",
+                "href": null,
+                "featured": false
+              }
+            ],
+            "form": {
+              "title": "Send Us a Message",
+              "subtitle": "Fill in the form and we'll get back to you shortly.",
+              "nameLabel": "Your Name",
+              "namePlaceholder": "John Doe",
+              "emailLabel": "Your Email",
+              "emailPlaceholder": "you@example.com",
+              "serviceLabel": "Select Service",
+              "servicePlaceholder": "Leak Detection & Repair",
+              "services": [
+                "Leak Detection & Repair",
+                "Drain Cleaning",
+                "Water Heater Service",
+                "Emergency Plumbing",
+                "Pipe Fitting & Replacement"
+              ],
+              "messageLabel": "Your Message",
+              "messagePlaceholder": "Tell us about your plumbing issue...",
+              "submitLabel": "Send Message",
+              "successMessage": "Thank you! Your message has been received. Our team will reach out shortly.",
+              "consent": {
+                "label": "I agree to the",
+                "termsLabel": "Terms & Conditions",
+                "termsHref": "/terms-and-conditions",
+                "andLabel": "and",
+                "privacyLabel": "Privacy Policy",
+                "privacyHref": "/privacy-policy",
+                "suffix": "."
+              }
+            },
+            "map": {
+              "id": "location-map",
+              "embedUrl": "https://www.google.com/maps?q=123+Pipe+Street,+New+York,+USA&output=embed",
+              "title": "Find Us on the Map",
+              "officeTitle": "PlumbinX Head Office",
+              "officeAddress": "123 Pipe Street, New York, USA",
+              "statusLabel": "Open 24/7"
+            }
+          }
+        }
+      },
+      "ServiceEnquiry": {
+        "variants": {
+          "HomeServiceServiceEnquiry1": {
+            "breadcrumb": {
+              "image": "/banner.webp",
+              "home": {
+                "label": "Home",
+                "href": "/"
+              },
+              "title": {
+                "normal": "Book Trusted",
+                "highlighted": "Plumbing Services"
+              },
+              "current": "Service Enquiry"
+            },
+            "eyebrow": "Service Enquiry",
+            "title": {
+              "normal": "Book Trusted",
+              "highlighted": "Plumbing Services"
+            },
+            "description": "Tell us what you need and our team will get back to you with the right expert, a clear estimate, and a convenient time slot.",
+            "highlights": [
+              {
+                "id": "quick-response",
+                "icon": "clock",
+                "title": "Quick Response",
+                "description": "Our team gets back to you fast with the right solution."
+              },
+              {
+                "id": "verified-professionals",
+                "icon": "shield",
+                "title": "Verified Professionals",
+                "description": "Background-checked, licensed plumbers you can trust."
+              },
+              {
+                "id": "transparent-pricing",
+                "icon": "check",
+                "title": "Transparent Pricing",
+                "description": "Clear estimates before work begins, no hidden charges."
+              }
+            ],
+            "urgentHelp": {
+              "eyebrow": "Need Help Right Now?",
+              "description": "Speak with our team for quick plumbing assistance.",
+              "phoneLabel": "+1 0000 0000",
+              "phoneHref": "tel:+100000000",
+              "image": "/about2.webp",
+              "imageAlt": "Friendly plumber in overalls ready to assist"
+            },
+            "form": {
+              "eyebrow": "Enquiry Form",
+              "title": "Get a Free Service Estimate",
+              "subtitle": "Fill in the details below and we'll schedule the right plumber for your home.",
+              "fullNameLabel": "Full Name",
+              "fullNamePlaceholder": "Your full name",
+              "phoneLabel": "Phone Number",
+              "phonePlaceholder": "Your phone number",
+              "emailLabel": "Email Address",
+              "emailPlaceholder": "you@example.com",
+              "serviceLabel": "Service Required",
+              "servicePlaceholder": "Select a service",
+              "services": [
+                "Leak Detection & Repair",
+                "Drain Cleaning",
+                "Water Heater Installation & Repair",
+                "Pipe Fitting & Repiping",
+                "Emergency Plumbing"
+              ],
+              "addressLabel": "Service Address",
+              "addressPlaceholder": "House no, street, city",
+              "dateLabel": "Preferred Date",
+              "timeLabel": "Preferred Time",
+              "timePlaceholder": "Select a time slot",
+              "timeSlots": [
+                "Morning (8:00 AM - 12:00 PM)",
+                "Afternoon (12:00 PM - 4:00 PM)",
+                "Evening (4:00 PM - 8:00 PM)",
+                "24/7 Emergency Dispatch"
+              ],
+              "messageLabel": "Message / Service Details",
+              "messagePlaceholder": "Tell us about the issue or service you need...",
+              "submitLabel": "Submit Enquiry",
+              "disclaimer": "By submitting this form, you agree to be contacted by PlumbinX regarding your service enquiry.",
+              "successMessage": "Your service enquiry has been submitted! Our dispatch team will contact you shortly to confirm your estimate and slot.",
+              "consent": {
+                "label": "I agree to the",
+                "termsLabel": "Terms & Conditions",
+                "termsHref": "/terms-and-conditions",
+                "andLabel": "and",
+                "privacyLabel": "Privacy Policy",
+                "privacyHref": "/privacy-policy",
+                "suffix": "."
+              }
+            }
+          }
+        }
+      },
+      "Pricing": {
+          "variants": {
+            "HomeServicePricing1": {
+              "breadcrumb": {
+                "image": "/banner.webp",
+                "home": {
+                  "label": "Home",
+                  "href": "/"
+                },
+                "title": {
+                  "normal": "Plans &",
+                  "highlighted": "Pricing"
+                },
+                "current": "Pricing"
+              },
+              "eyebrow": "Transparent Pricing",
+              "title": {
+                "normal": "Simple Plans for Every",
+                "highlighted": "Home"
+              },
+              "description": "Choose the right plumbing care plan for your household. Cancel or upgrade anytime.",
+              "billing": {
+                "monthlyLabel": "Monthly",
+                "yearlyLabel": "Yearly",
+                "saveLabel": "Save 20%",
+                "currencySymbol": "$",
+                "monthlyPeriod": "/ mo",
+                "yearlyPeriod": "/ mo",
+                "yearlyBillingLabel": "Billed annually at",
+                "yearlyPeriodTotal": " / year"
+              },
+              "featuredPlanId": "plumbinx-shield",
+              "selectedPlanLabel": "Selected Plan",
+              "plans": [
+                {
+                  "id": "essential-care",
+                  "icon": "wrench",
+                  "name": "Essential Care",
+                  "tier": "Standard Tier",
+                  "description": "Ideal for routine repairs and quick fixes.",
+                  "monthlyPrice": "49",
+                  "yearlyPrice": "39.20",
+                  "yearlyTotal": "470.40",
+                  "features": [
+                    "4 service visits per year",
+                    "Up to 2 hours of leak & drain care",
+                    "Priority scheduling within 24 hrs",
+                    "10% discount on extra repairs",
+                    "Verified licensed plumbers",
+                    "Standard phone support"
+                  ],
+                  "actionLabel": "Get Started",
+                  "actionHref": "/enquiry"
+                },
+                {
+                  "id": "plumbinx-shield",
+                  "icon": "shield",
+                  "name": "PlumbinX Shield",
+                  "tier": "Most Popular",
+                  "description": "Comprehensive year-round peace of mind.",
+                  "monthlyPrice": "99",
+                  "yearlyPrice": "79.20",
+                  "yearlyTotal": "950.40",
+                  "features": [
+                    "8 service visits per year",
+                    "Leak, drain & water heater care",
+                    "Priority response within 4 hours",
+                    "20% discount on extra services",
+                    "Free annual plumbing inspection",
+                    "24/7 dedicated emergency support",
+                    "Parts & labor warranty included"
+                  ],
+                  "actionLabel": "Choose Plan",
+                  "actionHref": "/enquiry"
+                },
+                {
+                  "id": "complete-home-pro",
+                  "icon": "award",
+                  "name": "Complete Home Pro",
+                  "tier": "Premium Tier",
+                  "description": "All-inclusive coverage for larger homes and estates.",
+                  "monthlyPrice": "189",
+                  "yearlyPrice": "151.20",
+                  "yearlyTotal": "1814.40",
+                  "features": [
+                    "Unlimited priority visits",
+                    "Complete plumbing system coverage",
+                    "Guaranteed 2-hour emergency response",
+                    "30% discount on all extra projects",
+                    "Dedicated personal account manager",
+                    "Bi-annual preventive tune-ups"
+                  ],
+                  "actionLabel": "Contact Sales",
+                  "actionHref": "/contact"
+                }
+              ]
+            }
+          }
+        },
+      "Legal": {
+        "variants": {
+          "HomeServiceLegal1": {
+            "privacy": {
+              "breadcrumb": {
+                "image": "/banner.webp",
+                "home": {
+                  "label": "Home",
+                  "href": "/"
+                },
+                "title": {
+                  "normal": "Privacy",
+                  "highlighted": "Policy"
+                },
+                "current": "Privacy Policy"
+              },
+              "eyebrow": "Privacy Policy",
+              "title": {
+                "normal": "How We Collect and",
+                "highlighted": "Protect Your Data"
+              },
+              "description": "We value your trust. This policy explains what information PlumbinX collects, how we use it, and the choices you have.",
+              "updated": "Last updated: January 2026",
+              "points": [
+                {
+                  "id": "collect",
+                  "title": "Information We Collect",
+                  "description": "We collect details you provide when booking a service, such as your name, address, phone number, email, and a description of the plumbing issue."
+                },
+                {
+                  "id": "use",
+                  "title": "How We Use Your Data",
+                  "description": "Your information helps us schedule visits, dispatch the right technician, prepare accurate estimates, and keep you updated about your service."
+                },
+                {
+                  "id": "booking",
+                  "title": "Bookings & Contact Details",
+                  "description": "Contact details are used to confirm appointments, send reminders, and follow up after a job to make sure everything is working as expected."
+                },
+                {
+                  "id": "payment",
+                  "title": "Payment Information",
+                  "description": "Payments are processed through secure, PCI-compliant providers. We never store full card numbers on our own servers."
+                },
+                {
+                  "id": "cookies",
+                  "title": "Cookies & Tracking",
+                  "description": "We use cookies to remember preferences and understand how visitors use our site. You can control cookies through your browser settings."
+                },
+                {
+                  "id": "sharing",
+                  "title": "Data Sharing",
+                  "description": "We only share information with trusted technicians, payment processors, and service partners who help us deliver your booking."
+                },
+                {
+                  "id": "security",
+                  "title": "Data Security",
+                  "description": "We apply industry-standard safeguards, including encryption and access controls, to protect your information from unauthorized access."
+                },
+                {
+                  "id": "rights",
+                  "title": "Your Privacy Rights",
+                  "description": "You may request access to, correction of, or deletion of your personal data at any time by contacting our support team."
+                },
+                {
+                  "id": "updates",
+                  "title": "Updates to This Policy",
+                  "description": "We may update this policy occasionally. Significant changes will be posted on this page along with a revised effective date."
+                }
+              ]
+            },
+            "terms": {
+              "breadcrumb": {
+                "image": "/banner.webp",
+                "home": {
+                  "label": "Home",
+                  "href": "/"
+                },
+                "title": {
+                  "normal": "Terms &",
+                  "highlighted": "Conditions"
+                },
+                "current": "Terms & Conditions"
+              },
+              "eyebrow": "Terms & Conditions",
+              "title": {
+                "normal": "The Rules That",
+                "highlighted": "Guide Our Service"
+              },
+              "description": "Please read these terms carefully before booking a PlumbinX service. By using our services, you agree to the following conditions.",
+              "updated": "Last updated: January 2026",
+              "points": [
+                {
+                  "id": "acceptance",
+                  "title": "Acceptance of Terms",
+                  "description": "By booking or using any PlumbinX service, you confirm that you have read and agree to these terms and conditions."
+                },
+                {
+                  "id": "bookings",
+                  "title": "Service Bookings",
+                  "description": "All appointments are subject to technician availability. We will confirm your booking and arrival window before the visit."
+                },
+                {
+                  "id": "pricing",
+                  "title": "Pricing & Estimates",
+                  "description": "Quotes are based on the information provided. Final pricing may change if additional work is required after inspection."
+                },
+                {
+                  "id": "cancellations",
+                  "title": "Cancellations & Rescheduling",
+                  "description": "Please notify us at least 24 hours in advance to reschedule or cancel without a fee."
+                },
+                {
+                  "id": "access",
+                  "title": "Technician Access",
+                  "description": "You agree to provide safe and reasonable access to the work area so our technicians can complete the job efficiently."
+                },
+                {
+                  "id": "warranty",
+                  "title": "Workmanship Warranty",
+                  "description": "Our workmanship is covered by a limited warranty. Parts and materials may carry separate manufacturer warranties."
+                },
+                {
+                  "id": "liability",
+                  "title": "Limitation of Liability",
+                  "description": "PlumbinX is not liable for indirect or consequential damages arising from the use of our services."
+                },
+                {
+                  "id": "ip",
+                  "title": "Intellectual Property",
+                  "description": "All website content, logos, and materials are the property of PlumbinX and may not be reused without permission."
+                },
+                {
+                  "id": "law",
+                  "title": "Governing Law",
+                  "description": "These terms are governed by the laws of the jurisdiction in which the service is provided."
+                }
+              ]
+            },
+            "refund": {
+              "breadcrumb": {
+                "image": "/banner.webp",
+                "home": {
+                  "label": "Home",
+                  "href": "/"
+                },
+                "title": {
+                  "normal": "Refund",
+                  "highlighted": "Policy"
+                },
+                "current": "Refund Policy"
+              },
+              "eyebrow": "Refund Policy",
+              "title": {
+                "normal": "Fair Refunds,",
+                "highlighted": "No Surprises"
+              },
+              "description": "We stand behind our work. Learn when you are eligible for a refund and how to request one.",
+              "updated": "Last updated: January 2026",
+              "points": [
+                {
+                  "id": "satisfaction",
+                  "title": "Satisfaction Guarantee",
+                  "description": "If you are not satisfied with a completed job, contact us within 30 days and we will arrange a re-visit or refund where eligible."
+                },
+                {
+                  "id": "cancellation-window",
+                  "title": "Cancellation Window",
+                  "description": "Cancellations made at least 24 hours before the scheduled visit qualify for a full deposit refund."
+                },
+                {
+                  "id": "completed-work",
+                  "title": "Completed Work",
+                  "description": "Refunds for completed work are assessed on a case-by-case basis after a review of the service performed."
+                },
+                {
+                  "id": "faulty-parts",
+                  "title": "Faulty Parts & Materials",
+                  "description": "Defective parts installed by our team are replaced or refunded in line with the supplier warranty."
+                },
+                {
+                  "id": "deposits",
+                  "title": "Deposit Refunds",
+                  "description": "Deposits are refundable when work has not yet started and all agreed conditions are met."
+                },
+                {
+                  "id": "emergency",
+                  "title": "Emergency Call-Outs",
+                  "description": "Emergency call-out fees cover immediate dispatch and may not be refundable once a technician is on the way."
+                },
+                {
+                  "id": "subscriptions",
+                  "title": "Subscription Plans",
+                  "description": "Plan payments can be cancelled anytime; refunds are prorated based on unused visits and the terms of your plan."
+                },
+                {
+                  "id": "request",
+                  "title": "How to Request a Refund",
+                  "description": "Email our support team with your booking reference and reason for the request. We will respond within two business days."
+                },
+                {
+                  "id": "processing",
+                  "title": "Processing Time",
+                  "description": "Approved refunds are returned to your original payment method within 5-10 business days."
+                }
+              ]
+            },
+            "cookie": {
+              "breadcrumb": {
+                "image": "/banner.webp",
+                "home": {
+                  "label": "Home",
+                  "href": "/"
+                },
+                "title": {
+                  "normal": "Cookie",
+                  "highlighted": "Policy"
+                },
+                "current": "Cookie Policy"
+              },
+              "eyebrow": "Cookie Policy",
+              "title": {
+                "normal": "How We Use",
+                "highlighted": "Cookies"
+              },
+              "description": "Cookies help our website work smoothly and help us improve your experience. Here is what we use and why.",
+              "updated": "Last updated: January 2026",
+              "points": [
+                {
+                  "id": "what",
+                  "title": "What Are Cookies",
+                  "description": "Cookies are small text files stored on your device that help websites remember information about your visit."
+                },
+                {
+                  "id": "necessary",
+                  "title": "Strictly Necessary Cookies",
+                  "description": "These cookies are essential for core features like booking forms and secure navigation, and cannot be switched off."
+                },
+                {
+                  "id": "performance",
+                  "title": "Performance Cookies",
+                  "description": "Performance cookies help us understand how visitors interact with our site so we can improve speed and usability."
+                },
+                {
+                  "id": "functional",
+                  "title": "Functional Cookies",
+                  "description": "Functional cookies remember your preferences, such as language or region, to provide a more personalized experience."
+                },
+                {
+                  "id": "analytics",
+                  "title": "Analytics Cookies",
+                  "description": "We use analytics to measure page visits and traffic sources, helping us understand what content is most useful."
+                },
+                {
+                  "id": "managing",
+                  "title": "Managing Cookies",
+                  "description": "You can accept, block, or delete cookies through your browser settings at any time."
+                },
+                {
+                  "id": "third-party",
+                  "title": "Third-Party Cookies",
+                  "description": "Some cookies may be set by trusted partners such as analytics or payment providers to support their services."
+                },
+                {
+                  "id": "dnt",
+                  "title": "Do Not Track",
+                  "description": "Our site currently does not respond to Do Not Track browser signals, but you can manage tracking via browser controls."
+                },
+                {
+                  "id": "changes",
+                  "title": "Policy Changes",
+                  "description": "We may update this cookie policy as our services evolve. Check this page for the latest information."
+                }
+              ]
+            }
+          }
+        }
+      },
+      "ThankYou": {
+        "variants": {
+          "HomeServiceThankYou1": {
+            "eyebrow": "Request Received",
+            "title": {
+              "normal": "Thank You for",
+              "highlighted": "Reaching Out"
+            },
+            "description": "Your request has been submitted successfully. Our team will contact you shortly to confirm the details.",
+            "note": "Need urgent help? Our team is available 24/7 for emergency plumbing.",
+            "phoneLabel": "+1 (000) 000-0000",
+            "phoneHref": "tel:+10000000",
+            "actions": [
+              {
+                "label": "Back to Home",
+                "href": "/",
+                "variant": "primary"
+              },
+              {
+                "label": "Book Another Service",
+                "href": "/enquiry",
+                "variant": "secondary"
+              }
+            ]
+          }
+        }
+      }
+      }
+    }
+  }
