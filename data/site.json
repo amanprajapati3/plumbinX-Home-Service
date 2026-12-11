@@ -530,13 +530,13 @@
                 {
                   "label": "Email",
                   "icon": "email",
-                  "value": "info@plumbinx.com",
-                  "href": "mailto:info@plumbinx.com"
+                  "value": "info@example.com",
+                  "href": "mailto:info@example.com"
                 },
                 {
                   "label": "Address",
                   "icon": "address",
-                  "value": "2464 Royal Ln, Mesa, New Jersey 45463",
+                  "value": "123 Pipe Street, New York, USA",
                   "href": "https://maps.google.com/?q=2464+Royal+Ln+Mesa+New+Jersey+45463"
                 }
               ]
@@ -1796,7 +1796,7 @@
               },
               {
                 "label": "Call Now",
-                "href": "tel:+10000000",
+                "href": "tel:+1 (000) 000-0000",
                 "variant": "secondary",
                 "icon": "phone"
               }
@@ -2168,9 +2168,9 @@
                 "location": "New York, USA",
                 "image": "/people/testimonial-1.webp",
                 "imageAlt": "James Wilson, Lead Plumbing Specialist",
-                "phone": "tel:+12125550148",
+                "phone": "tel:+1 (000) 000-0000",
                 "socialUrl": "https://facebook.com",
-                "email": "mailto:james@example.com"
+                "email": "mailto:info@example.com"
               },
               {
                 "id": "oliver-thompson",
@@ -2180,9 +2180,9 @@
                 "location": "London, UK",
                 "image": "/people/testimonial-2.webp",
                 "imageAlt": "Oliver Thompson, Operations and Service Coordinator",
-                "phone": "tel:+442079460192",
+                "phone": "tel:+1 (000) 000-0000",
                 "socialUrl": "https://facebook.com",
-                "email": "mailto:oliver@example.com"
+                "email": "mailto:info@example.com"
               },
               {
                 "id": "hiroshi-tanaka",
@@ -2192,9 +2192,9 @@
                 "location": "Tokyo, Japan",
                 "image": "/people/testimonial-3.webp",
                 "imageAlt": "Hiroshi Tanaka, Master Plumbing Technician",
-                "phone": "tel:+81355550184",
+                "phone": "tel:+1 (000) 000-0000",
                 "socialUrl": "https://facebook.com",
-                "email": "mailto:hiroshi@example.com"
+                "email": "mailto:info@example.com"
               },
               {
                 "id": "li-wei",
@@ -2204,9 +2204,9 @@
                 "location": "Shanghai, China",
                 "image": "/people/testimonial-4.webp",
                 "imageAlt": "Li Wei, Senior Pipe Fitter",
-                "phone": "tel:+862155550139",
+                "phone": "tel:+1 (000) 000-0000",
                 "socialUrl": "https://facebook.com",
-                "email": "mailto:liwei@example.com"
+                "email": "mailto:info@example.com"
               },
               {
                 "id": "daniel-brown",
@@ -2216,9 +2216,9 @@
                 "location": "Melbourne, Australia",
                 "image": "/people/testimonial-5.webp",
                 "imageAlt": "Daniel Brown, Customer Support Lead",
-                "phone": "tel:+61390180177",
+                "phone": "tel:+1 (000) 000-0000",
                 "socialUrl": "https://facebook.com",
-                "email": "mailto:daniel@example.com"
+                "email": "mailto:info@example.com"
               },
               {
                 "id": "lucas-martin",
@@ -2228,9 +2228,9 @@
                 "location": "Toronto, Canada",
                 "image": "/people/testimonial-6.webp",
                 "imageAlt": "Lucas Martin, Water Heater Expert",
-                "phone": "tel:+14165550195",
+                "phone": "tel:+1 (000) 000-0000",
                 "socialUrl": "https://facebook.com",
-                "email": "mailto:lucas@example.com"
+                "email": "mailto:info@example.com"
               },
               {
                 "id": "sofia-ramirez",
@@ -2240,9 +2240,9 @@
                 "location": "Madrid, Spain",
                 "image": "/people/testimonial-3.webp",
                 "imageAlt": "Sofia Ramirez, Drainage Systems Specialist",
-                "phone": "tel:+34915550110",
+                "phone": "tel:+1 (000) 000-0000",
                 "socialUrl": "https://facebook.com",
-                "email": "mailto:sofia@example.com"
+                "email": "mailto:info@example.com"
               },
               {
                 "id": "ethan-clarke",
@@ -2252,9 +2252,9 @@
                 "location": "Dublin, Ireland",
                 "image": "/people/testimonial-1.webp",
                 "imageAlt": "Ethan Clarke, Emergency Response Technician",
-                "phone": "tel:+35315550121",
+                "phone": "tel:+1 (000) 000-0000",
                 "socialUrl": "https://facebook.com",
-                "email": "mailto:ethan@example.com"
+                "email": "mailto:info@example.com"
               }
             ]
           }
@@ -2599,8 +2599,8 @@
                 "id": "email",
                 "icon": "email",
                 "label": "Email",
-                "value": "info@plumbinx.com",
-                "href": "mailto:info@plumbinx.com",
+                "value": "info@example.com",
+                "href": "mailto:info@example.com",
                 "featured": false
               },
               {
@@ -2626,7 +2626,7 @@
               "nameLabel": "Your Name",
               "namePlaceholder": "John Doe",
               "emailLabel": "Your Email",
-              "emailPlaceholder": "you@example.com",
+              "emailPlaceholder": "info@example.com",
               "serviceLabel": "Select Service",
               "servicePlaceholder": "Leak Detection & Repair",
               "services": [
@@ -2720,7 +2720,7 @@
               "phoneLabel": "Phone Number",
               "phonePlaceholder": "Your phone number",
               "emailLabel": "Email Address",
-              "emailPlaceholder": "you@example.com",
+              "emailPlaceholder": "info@example.com",
               "serviceLabel": "Service Required",
               "servicePlaceholder": "Select a service",
               "services": [
