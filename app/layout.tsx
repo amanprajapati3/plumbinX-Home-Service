@@ -1,8 +1,22 @@
 import type { Metadata } from "next";
+import { Bodoni_Moda, Merriweather } from "next/font/google";
 import "./globals.css";
 import Header from "./component/layout/header/Header";
 import Footer from "./component/layout/footer/Footer";
+import SmoothScroll from "./component/common/SmoothScroll";
 
+const bodoniModa = Bodoni_Moda({
+  subsets: ["latin"],
+  variable: "--font-bodoni",
+  display: "swap",
+});
+
+const merriweather = Merriweather({
+  subsets: ["latin"],
+  weight: "variable",
+  variable: "--font-merriweather",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
   title: "PlumbinX",
@@ -13,9 +27,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={` h-full antialiased`}
+      className={`${bodoniModa.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">
+      <body className={`${merriweather.className} min-h-full flex flex-col`}>
+        <SmoothScroll/>
         <Header/>
         {children}
         <Footer/>

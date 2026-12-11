@@ -62,6 +62,7 @@ export type HomeServiceServiceDetailData =
 const sec = siteData.HomeServiceIndustries.sections;
 
 export const site = {
+  icons: siteData.icons,
   header: sec.Header.variants.HomeServiceHeader1,
   footer: sec.Footer.variants.HomeServiceFooter1,
   banner: sec.Banner.variants.HomeServiceBanner1,
@@ -83,8 +84,13 @@ export const site = {
   legal: sec.Legal.variants.HomeServiceLegal1,
   thankYou: sec.ThankYou.variants.HomeServiceThankYou1,
   teamDetails: sec.TeamDetails.variants.HomeServiceTeamDetails1.profiles,
+  teamDetailsLabels: sec.TeamDetails.variants.HomeServiceTeamDetails1.labels,
+  teamDetailsLoading: sec.TeamDetails.variants.HomeServiceTeamDetails1.loadingLabel,
   blogDetails: sec.BlogDetails.variants.HomeServiceBlogDetails1.articles,
+  blogDetailsLabels: sec.BlogDetails.variants.HomeServiceBlogDetails1.labels,
   serviceDetails: sec.ServiceDetails.variants.HomeServiceServiceDetails1.pages,
+  serviceDetailsProcessLabel: sec.ServiceDetails.variants.HomeServiceServiceDetails1.processLabel,
+  serviceDetailsLoading: sec.ServiceDetails.variants.HomeServiceServiceDetails1.loadingLabel,
 };
 
 export default siteData;

@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import {
   FaAward,
@@ -59,6 +60,13 @@ function renderValueIcon(icon: string) {
     default:
       return <FaShieldAlt aria-hidden="true" className="text-lg text-[#191932]" />;
   }
+}
+
+const siteIconMap: Record<string, typeof FaWrench> = { wrench: FaWrench };
+
+function renderSiteIcon(className?: string) {
+  const Icon = siteIconMap[site.icons.eyebrow] ?? FaWrench;
+  return <Icon aria-hidden="true" className={className} />;
 }
 
 export default function MissionVisionPage({
@@ -205,10 +213,12 @@ export default function MissionVisionPage({
             className={`${reveal(360).className} relative mt-8 overflow-hidden rounded-3xl bg-[#191932] text-white shadow-sm`}
           >
             {coreValues.image ? (
-              <img
+              <Image
                 src={coreValues.image}
                 alt={coreValues.imageAlt}
-                className="pointer-events-none absolute inset-0 h-full w-full object-cover object-center opacity-30"
+                fill
+                sizes="100vw"
+                className="pointer-events-none object-cover object-center opacity-30"
               />
             ) : null}
 

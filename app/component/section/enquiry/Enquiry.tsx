@@ -1,5 +1,6 @@
 ﻿"use client";
 
+import Image from "next/image";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import {
   FaCheck,
@@ -60,6 +61,13 @@ type Consent = {
   privacyHref: string;
   suffix?: string;
 };
+
+const siteIconMap: Record<string, typeof FaWrench> = { wrench: FaWrench };
+
+function renderSiteIcon(className?: string) {
+  const Icon = siteIconMap[site.icons.eyebrow] ?? FaWrench;
+  return <Icon aria-hidden="true" className={className} />;
+}
 
 export default function ServiceEnquiryPage({
   data,
@@ -157,10 +165,12 @@ export default function ServiceEnquiryPage({
                 </div>
 
                 <div className="relative min-h-[160px] bg-[#f6f7f9] sm:col-span-5 sm:min-h-full">
-                  <img
+                  <Image
                     src={urgentHelp.image}
                     alt={urgentHelp.imageAlt}
-                    className="h-full w-full object-cover object-top"
+                    fill
+                    sizes="(max-width: 640px) 100vw, 42vw"
+                    className="object-cover object-top"
                   />
                 </div>
               </div>

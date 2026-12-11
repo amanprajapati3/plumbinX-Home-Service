@@ -1,5 +1,6 @@
 ﻿"use client";
 
+import Image from "next/image";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import {
   FaClock,
@@ -76,6 +77,13 @@ type Consent = {
   suffix?: string;
 };
 
+const siteIconMap: Record<string, typeof FaWrench> = { wrench: FaWrench };
+
+function renderSiteIcon(className?: string) {
+  const Icon = siteIconMap[site.icons.eyebrow] ?? FaWrench;
+  return <Icon aria-hidden="true" className={className} />;
+}
+
 export default function ContactPage({
   data,
   className = "",
@@ -118,7 +126,7 @@ export default function ContactPage({
               }`}
             >
               <p className="mb-1 inline-flex items-center justify-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#083f61]">
-                <FaWrench aria-hidden="true" className="shrink-0" />
+                {renderSiteIcon("shrink-0")}
                 <span>{content.eyebrow}</span>
                 <FaWrench aria-hidden="true" className="shrink-0 -scale-x-100" />
               </p>
@@ -365,10 +373,12 @@ export default function ContactPage({
                   className="h-full w-full border-0 grayscale-[15%]"
                 />
               ) : map.image ? (
-                <img
+                <Image
                   src={map.image}
                   alt={map.imageAlt ?? map.officeTitle}
-                  className="h-full w-full object-cover"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 55vw"
+                  className="object-cover"
                 />
               ) : null}
             </div>

@@ -1,5 +1,6 @@
 ﻿"use client";
 
+import Image from "next/image";
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -118,6 +119,13 @@ function CountUp({
   );
 }
 
+const siteIconMap: Record<string, typeof FaWrench> = { wrench: FaWrench };
+
+function renderSiteIcon(className?: string) {
+  const Icon = siteIconMap[site.icons.eyebrow] ?? FaWrench;
+  return <Icon aria-hidden="true" className={className} />;
+}
+
 export default function About({
   data,
   className = "",
@@ -168,10 +176,12 @@ export default function About({
                 style={reveal(0).style}
                 className={`${reveal(0).className} group relative aspect-[16/9] w-full cursor-pointer overflow-hidden rounded-3xl sm:aspect-[4/3] lg:order-1 lg:aspect-[5/6] lg:max-w-none`}
               >
-                <img
+                <Image
                   src={content.videoImage}
                   alt=""
-                  className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  fill
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 30vw"
+                  className="object-cover transition-transform duration-700 group-hover:scale-110"
                 />
                 <div className="absolute inset-0 bg-[#191932]/0 transition-colors duration-500 group-hover:bg-[#191932]/25" />
                 <button
@@ -193,10 +203,12 @@ export default function About({
                 className={`${reveal(300).className} group relative aspect-[193/270] w-full overflow-hidden rounded-3xl sm:aspect-[4/3] lg:order-3 lg:row-span-2 lg:aspect-auto lg:min-h-[360px]`}
                 style={reveal(300).style}
               >
-                <img
+                <Image
                   src={content.sideImages.subRight}
                   alt=""
-                  className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105 lg:absolute lg:inset-0"
+                  fill
+                  sizes="(max-width: 1024px) 50vw, 30vw"
+                  className="object-cover transition-transform duration-700 group-hover:scale-105"
                 />
                 <div className="absolute inset-x-0 bottom-0 h-1 origin-left scale-x-0 bg-[#c8f321] transition-transform duration-500 group-hover:scale-x-100" />
               </div>
@@ -208,7 +220,7 @@ export default function About({
               style={reveal(150).style}
             >
               <p className="mb-3 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#083f61]">
-                <FaWrench aria-hidden="true" className="shrink-0" />
+                {renderSiteIcon("shrink-0")}
                 <span>{content.eyebrow}</span>
                 <FaWrench aria-hidden="true" className="shrink-0 -scale-x-100" />
               </p>

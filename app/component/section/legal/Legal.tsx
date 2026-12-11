@@ -27,6 +27,13 @@ function useInView<T extends HTMLElement>(threshold = 0.12) {
   return { ref, inView };
 }
 
+const siteIconMap: Record<string, typeof FaWrench> = { wrench: FaWrench };
+
+function renderSiteIcon(className?: string) {
+  const Icon = siteIconMap[site.icons.eyebrow] ?? FaWrench;
+  return <Icon aria-hidden="true" className={className} />;
+}
+
 export default function LegalPage({
   data,
   className = "",

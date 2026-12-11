@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { FaPhoneAlt, FaWrench } from "react-icons/fa";
 import { FiArrowUpRight, FiMinus, FiPlus } from "react-icons/fi";
@@ -30,6 +31,13 @@ function useInView<T extends HTMLElement>(threshold = 0.15) {
   }, [threshold]);
 
   return { ref, inView };
+}
+
+const siteIconMap: Record<string, typeof FaWrench> = { wrench: FaWrench };
+
+function renderSiteIcon(className?: string) {
+  const Icon = siteIconMap[site.icons.eyebrow] ?? FaWrench;
+  return <Icon aria-hidden="true" className={className} />;
 }
 
 export default function FaqPage({
@@ -104,10 +112,12 @@ export default function FaqPage({
 
               {/* Technician Photo */}
               <div className="group relative aspect-[4/4.2] w-full overflow-hidden rounded-3xl bg-[#f6f7f9] shadow-sm">
-                <img
+                <Image
                   src={media.image}
                   alt={media.imageAlt}
-                  className="h-full w-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  className="object-cover object-top transition-transform duration-700 group-hover:scale-105"
                 />
               </div>
 

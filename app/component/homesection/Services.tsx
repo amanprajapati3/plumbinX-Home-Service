@@ -1,5 +1,6 @@
 ﻿"use client";
 
+import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { FaWrench } from "react-icons/fa";
@@ -31,6 +32,13 @@ type ServiceProps = SectionProps<HomeServiceServiceData> & {
   limit?: number;
   showViewAll?: boolean;
 };
+
+const siteIconMap: Record<string, typeof FaWrench> = { wrench: FaWrench };
+
+function renderSiteIcon(className?: string) {
+  const Icon = siteIconMap[site.icons.eyebrow] ?? FaWrench;
+  return <Icon aria-hidden="true" className={className} />;
+}
 
 export default function Service({
   data,
@@ -84,7 +92,7 @@ export default function Service({
       <div className="mx-auto max-w-[1320px] px-4 sm:px-6">
         <div className="text-center">
           <p className="mb-1 inline-flex items-center justify-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#083f61]">
-            <FaWrench aria-hidden="true" className="shrink-0" />
+            {renderSiteIcon("shrink-0")}
             <span>{content.eyebrow}</span>
             <FaWrench aria-hidden="true" className="shrink-0 -scale-x-100" />
           </p>
@@ -114,10 +122,12 @@ export default function Service({
               }`}
               style={{ transitionDelay: inView ? `${150 + i * 120}ms` : "0ms" }}
             >
-              <img
+              <Image
                 src={service.image}
                 alt={service.title}
-                className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
+                fill
+                sizes="(max-width: 640px) 82vw, (max-width: 1024px) 50vw, 25vw"
+                className="object-cover transition-transform duration-700 group-hover:scale-110"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-[#191932]/70 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
 

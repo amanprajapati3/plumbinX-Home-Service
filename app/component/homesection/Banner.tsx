@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { FiArrowUpRight } from "react-icons/fi";
 import { site, type HomeServiceBannerData, type SectionProps } from "@/data";
@@ -15,10 +16,13 @@ export default function Banner({
       className={`relative isolate flex min-h-[620px] items-center overflow-hidden lg:min-h-[650px] ${className}`}
     >
       {/* Background image */}
-      <img
+      <Image
         src={banner.bgImageUrl}
         alt=""
-        className="absolute inset-0 -z-20 h-full w-full"
+        fill
+        preload
+        sizes="100vw"
+        className="-z-20 object-cover"
       />
       <div className="absolute inset-0 -z-10 bg-gradient-to-r from-black/35 via-black/10 to-transparent" />
 
@@ -49,11 +53,13 @@ export default function Banner({
             <p className="mb-3 text-[13px] font-medium leading-snug text-white/95">
               {banner.sideCard.text}
             </p>
-            <div className="overflow-hidden rounded-[22px] border-[3px] border-white/70 bg-white/20 backdrop-blur-sm">
-              <img
+            <div className="relative aspect-[4/3] overflow-hidden rounded-[22px] border-[3px] border-white/70 bg-white/20 backdrop-blur-sm">
+              <Image
                 src={banner.sideCard.image}
                 alt={banner.sideCard.imageAlt}
-                className="aspect-[4/3] hover:scale-110 transition-all duration-500 cursor-pointer w-full object-cover"
+                fill
+                sizes="(max-width: 1024px) 250px, 260px"
+                className="object-cover hover:scale-110 transition-all duration-500 cursor-pointer"
               />
             </div>
           </div>

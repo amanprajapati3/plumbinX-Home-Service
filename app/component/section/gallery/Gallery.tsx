@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
   FiArrowUpRight,
@@ -39,6 +40,13 @@ function useInView<T extends HTMLElement>(threshold = 0.12) {
   }, [threshold]);
 
   return { ref, inView };
+}
+
+const siteIconMap: Record<string, typeof FaWrench> = { wrench: FaWrench };
+
+function renderSiteIcon(className?: string) {
+  const Icon = siteIconMap[site.icons.eyebrow] ?? FaWrench;
+  return <Icon aria-hidden="true" className={className} />;
 }
 
 export default function WorkGalleryPage({
@@ -171,10 +179,12 @@ export default function WorkGalleryPage({
                 onClick={() => setSelectedIndex(idx)}
                 className="group relative aspect-[4/3.5] w-[82vw] max-w-[340px] shrink-0 snap-start cursor-pointer overflow-hidden rounded-3xl bg-[#f6f7f9] shadow-sm"
               >
-                <img
+                <Image
                   src={item.image}
                   alt={item.imageAlt}
-                  className="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                  fill
+                  sizes="(max-width: 640px) 82vw, (max-width: 1024px) 50vw, 33vw"
+                  className="object-cover object-center transition-transform duration-700 group-hover:scale-105"
                 />
 
                 {/* Category Tag */}
@@ -219,10 +229,12 @@ export default function WorkGalleryPage({
                         isTall ? "aspect-[4/4.6]" : "aspect-[4/3.1]"
                       }`}
                     >
-                      <img
+                      <Image
                         src={item.image}
                         alt={item.imageAlt}
-                        className="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                        fill
+                        sizes="(max-width: 640px) 82vw, (max-width: 1024px) 50vw, 33vw"
+                        className="object-cover object-center transition-transform duration-700 group-hover:scale-105"
                       />
 
                       {/* Category Tag */}
@@ -294,9 +306,11 @@ export default function WorkGalleryPage({
             onClick={(e) => e.stopPropagation()}
             className="flex max-h-[85vh] w-full max-w-6xl animate-in fade-in duration-200 flex-col items-center"
           >
-            <img
+            <Image
               src={selectedItem.image}
               alt={selectedItem.imageAlt}
+              width={1600}
+              height={1000}
               className="max-h-[75vh] w-full rounded-xl object-contain shadow-2xl sm:rounded-2xl"
             />
 

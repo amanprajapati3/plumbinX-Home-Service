@@ -20,6 +20,13 @@ function renderPlanIcon(icon: string) {
   }
 }
 
+const siteIconMap: Record<string, typeof FaWrench> = { wrench: FaWrench };
+
+function renderSiteIcon(className?: string) {
+  const Icon = siteIconMap[site.icons.eyebrow] ?? FaWrench;
+  return <Icon aria-hidden="true" className={className} />;
+}
+
 export default function PricePage() {
   const content: HomeServicePricingData = site.pricing;
   const [billingCycle, setBillingCycle] = useState<BillingCycle>("monthly");

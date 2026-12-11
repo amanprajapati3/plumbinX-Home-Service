@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { FaQuoteLeft, FaStar, FaWrench } from "react-icons/fa";
 import { FiChevronLeft, FiChevronRight, FiPlus } from "react-icons/fi";
@@ -34,6 +35,13 @@ type TestimonialProps = SectionProps<HomeServiceTestimonialData> & {
   layout?: "feature" | "grid";
   limit?: number;
 };
+
+const siteIconMap: Record<string, typeof FaWrench> = { wrench: FaWrench };
+
+function renderSiteIcon(className?: string) {
+  const Icon = siteIconMap[site.icons.eyebrow] ?? FaWrench;
+  return <Icon aria-hidden="true" className={className} />;
+}
 
 export default function Testimonial({
   data,
@@ -128,7 +136,7 @@ export default function Testimonial({
       <div className="mx-auto max-w-[1320px] px-4 sm:px-6">
         <div className={`${reveal(0).className} text-center`} style={reveal(0).style}>
           <p className="mb-1 inline-flex items-center justify-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#083f61]">
-            <FaWrench aria-hidden="true" className="shrink-0" />
+            {renderSiteIcon("shrink-0")}
             <span>{content.eyebrow}</span>
             <FaWrench aria-hidden="true" className="shrink-0 -scale-x-100" />
           </p>
@@ -173,7 +181,7 @@ export default function Testimonial({
 
                   <div className="mt-7 flex items-center gap-4 border-t border-[#191932]/10 pt-5">
                     <div className="relative h-14 w-14 shrink-0 overflow-hidden rounded-full ring-2 ring-[#c8f321]/60">
-                      <img src={item.image} alt={item.name} className="h-full w-full object-cover object-top" />
+                      <Image src={item.image} alt={item.name} fill sizes="56px" className="object-cover object-top" />
                     </div>
                     <div className="min-w-0">
                       <p className="truncate text-base font-semibold text-[#191932]">{item.name}</p>
@@ -212,11 +220,13 @@ export default function Testimonial({
               <div className="group/img relative mx-auto w-full max-w-[440px] lg:mx-0 lg:max-w-none">
                 <div className="absolute inset-0 translate-x-4 translate-y-4 rounded-[28px] bg-[#c8f321] transition-transform duration-500 group-hover/img:translate-x-6 group-hover/img:translate-y-6 sm:translate-x-5 sm:translate-y-5" />
                 <div className="relative aspect-[4/3.5] overflow-hidden rounded-[28px] bg-white shadow-[0_20px_50px_rgba(25,25,50,0.18)]">
-                  <img
+                  <Image
                     key={`${current.image}-${current.id}`}
                     src={current.image}
                     alt={current.name}
-                    className={`absolute inset-0 h-full w-full object-cover object-top transition-all duration-700 group-hover/img:scale-110 ${
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 40vw"
+                    className={`object-cover object-top transition-all duration-700 group-hover/img:scale-110 ${
                       visible ? "opacity-100" : "opacity-0"
                     }`}
                   />
@@ -289,7 +299,7 @@ export default function Testimonial({
             <div className="mt-12 flex flex-col gap-4 border-t border-[#191932]/10 pt-6 sm:flex-row sm:items-center sm:justify-between lg:mt-14">
               <div className="flex items-center">
                 {avatars.map((src, i) => (
-                  <img key={`${src}-${i}`} src={src} alt={`Client avatar ${i + 1}`} className={`h-11 w-11 rounded-full border-2 border-white object-cover transition-transform duration-300 hover:z-10 hover:-translate-y-1 hover:scale-110 ${i > 0 ? "-ml-3" : ""}`} />
+                  <Image key={`${src}-${i}`} src={src} alt={`Client avatar ${i + 1}`} width={44} height={44} className={`h-11 w-11 rounded-full border-2 border-white object-cover transition-transform duration-300 hover:z-10 hover:-translate-y-1 hover:scale-110 ${i > 0 ? "-ml-3" : ""}`} />
                 ))}
                 <span className="group -ml-3 flex h-11 w-11 items-center justify-center rounded-full border-2 border-white bg-[#c8f321] text-[#191932]">
                   <FiPlus className="transition-transform duration-500 group-hover:rotate-180" />

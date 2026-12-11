@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import {
   FaEnvelope,
@@ -35,6 +36,13 @@ function useInView<T extends HTMLElement>(threshold = 0.12) {
   }, [threshold]);
 
   return { ref, inView };
+}
+
+const siteIconMap: Record<string, typeof FaWrench> = { wrench: FaWrench };
+
+function renderSiteIcon(className?: string) {
+  const Icon = siteIconMap[site.icons.eyebrow] ?? FaWrench;
+  return <Icon aria-hidden="true" className={className} />;
 }
 
 export default function TeamPage({
@@ -128,10 +136,12 @@ export default function TeamPage({
                 className="group relative min-w-[58%] shrink-0 snap-start overflow-hidden rounded-3xl border border-[#191932]/10 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-md sm:min-w-0 sm:shrink"
               >
                 <div className="group/img relative aspect-[9/14] w-full overflow-hidden rounded-3xl bg-[#f6f7f9]">
-                  <img
+                  <Image
                     src={member.image}
                     alt={member.imageAlt}
-                    className="absolute inset-0 h-full w-full object-cover object-top transition-transform duration-700 group-hover/img:scale-105"
+                    fill
+                    sizes="(max-width: 640px) 58vw, (max-width: 1024px) 50vw, 33vw"
+                    className="object-cover object-top transition-transform duration-700 group-hover/img:scale-105"
                   />
                   <Link
                     href={`/team/${member.id}`}

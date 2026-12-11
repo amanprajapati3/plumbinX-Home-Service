@@ -1,5 +1,6 @@
 ﻿"use client";
 
+import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { FaWrench } from "react-icons/fa";
@@ -34,6 +35,13 @@ type BlogProps = SectionProps<HomeServiceBlogData> & {
 };
 
 type BlogPost = (typeof site.blog.posts)[number] & { excerpt?: string };
+
+const siteIconMap: Record<string, typeof FaWrench> = { wrench: FaWrench };
+
+function renderSiteIcon(className?: string) {
+  const Icon = siteIconMap[site.icons.eyebrow] ?? FaWrench;
+  return <Icon aria-hidden="true" className={className} />;
+}
 
 export default function Blog({
   data,
@@ -86,21 +94,23 @@ export default function Blog({
   return (
     <section ref={ref} className={`bg-white py-8 md:py-12 ${className}`}>
       <div className="mx-auto max-w-[1320px] px-4 sm:px-6">
-        <p className="mb-1 inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#083f61]">
-          <FaWrench aria-hidden="true" className="shrink-0" />
-          <span>{content.eyebrow}</span>
-          <FaWrench aria-hidden="true" className="shrink-0 -scale-x-100" />
-        </p>
-        <h2
-          className={`text-[34px] font-medium leading-[1.15] text-[#191932] transition-all duration-700 sm:text-4xl lg:text-[40px] ${
-            inView ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
-          }`}
-        >
-          {content.title.normal} <span>{content.title.highlighted}</span>
-        </h2>
-        <p className="mt-2 max-w-2xl text-base leading-relaxed text-[#191932]">
-          {content.description}
-        </p>
+        <div className="text-center">
+          <p className="mb-1 inline-flex items-center justify-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#083f61]">
+            {renderSiteIcon("shrink-0")}
+            <span>{content.eyebrow}</span>
+            <FaWrench aria-hidden="true" className="shrink-0 -scale-x-100" />
+          </p>
+          <h2
+            className={`mx-auto max-w-[420px] text-center text-[34px] font-medium leading-[1.15] text-[#191932] transition-all duration-700 sm:text-4xl lg:text-[40px] ${
+              inView ? "translate-y-0 opacity-100" : "translate-y-8 opacity-0"
+            }`}
+          >
+            {content.title.normal} <span>{content.title.highlighted}</span>
+          </h2>
+          <p className="mx-auto mt-2 max-w-2xl text-base leading-relaxed text-[#191932]">
+            {content.description}
+          </p>
+        </div>
 
         <div
           ref={scrollerRef}
@@ -110,7 +120,7 @@ export default function Blog({
           {posts.map((post, i) => (
             <Link
               key={post.id}
-              href={`/${post.slug}`}
+              href={`/blog/${post.slug}`}
               className={`group block min-w-[84%] snap-start rounded-3xl border border-[#191932]/10 bg-white p-1.5 shadow-[0_2px_12px_rgba(25,25,50,0.04)] transition-all duration-700  hover:border-[#c8f321] hover:shadow-[0_24px_50px_rgba(25,25,50,0.14)] sm:min-w-0 ${
                 inView
                   ? "translate-y-0 opacity-100"
@@ -119,10 +129,12 @@ export default function Blog({
               style={{ transitionDelay: inView ? `${150 + i * 150}ms` : "0ms" }}
             >
               <div className="relative aspect-[190/165] overflow-hidden rounded-[20px]">
-                <img
+                <Image
                   src={post.image}
                   alt={post.title}
-                  className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  fill
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  className="object-cover transition-transform duration-700 group-hover:scale-110"
                 />
                 <div className="absolute inset-0 bg-[#191932]/0 transition-colors duration-500 group-hover:bg-[#191932]/20" />
               </div>

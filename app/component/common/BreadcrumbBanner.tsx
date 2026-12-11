@@ -1,8 +1,17 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { FaWrench } from "react-icons/fa";
 import { FiChevronRight } from "react-icons/fi";
+import { site } from "@/data";
+
+const siteIconMap: Record<string, typeof FaWrench> = { wrench: FaWrench };
+
+function renderSiteIcon(className?: string) {
+  const Icon = siteIconMap[site.icons.eyebrow] ?? FaWrench;
+  return <Icon aria-hidden="true" className={className} />;
+}
 
 export interface BreadcrumbTitle {
   normal: string;
@@ -52,11 +61,13 @@ export default function BreadcrumbBanner({
     >
       {/* Background Photo */}
       {image ? (
-        <img
+        <Image
           src={image}
           alt=""
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 h-full w-full object-cover object-center opacity-45"
+          fill
+          sizes="100vw"
+          className="pointer-events-none object-cover object-center opacity-45"
         />
       ) : null}
 
@@ -113,10 +124,7 @@ export default function BreadcrumbBanner({
           aria-label="Breadcrumb trail"
           className="mt-6 inline-flex max-w-full flex-wrap items-center justify-center gap-2 rounded-full border border-white/15 bg-[#191932]/70 px-5 py-2 text-xs font-medium backdrop-blur-md sm:text-sm"
         >
-          <FaWrench
-            aria-hidden="true"
-            className="shrink-0 text-xl text-[#c8f321]"
-          />
+          {renderSiteIcon("shrink-0 text-xl text-[#c8f321]")}
           <Link
             href={home.href}
             className="text-white/85 text-base transition-colors hover:text-white"

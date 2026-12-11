@@ -1,4 +1,5 @@
 import { Suspense } from "react";
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import {
   FaEnvelope,
@@ -60,10 +61,12 @@ async function TeamMemberContent({ params }: TeamMemberPageProps) {
                 className="absolute -bottom-2.5 left-0 h-2/5 w-3/5 rounded-3xl bg-[#c8f321]"
               />
               <div className="relative aspect-[4/4.5] overflow-hidden rounded-3xl bg-[#f3f5f6]">
-                <img
+                <Image
                   src={member.image}
                   alt={member.imageAlt}
-                  className="h-full w-full object-cover object-top"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 460px"
+                  className="object-cover object-top"
                 />
               </div>
               <span className="absolute bottom-4 left-4 rounded-full bg-[#c8f321] px-4 py-2 text-xs font-bold text-[#191932] shadow-sm sm:text-sm">

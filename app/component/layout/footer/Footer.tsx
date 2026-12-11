@@ -1,6 +1,7 @@
 ﻿
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { FaFacebookF, FaInstagram, FaTwitter, FaGoogle, FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
 import { site, type HomeServiceFooterData, type SectionProps } from "@/data";
@@ -12,20 +13,18 @@ const socialIcons: Record<string, typeof FaFacebookF> = {
   google: FaGoogle,
 };
 
-type ContactItem = { label: string; value: string; href: string };
-type ContactData = { title: string; items: ContactItem[] };
+const contactIcons: Record<string, typeof FaPhoneAlt> = {
+  phone: FaPhoneAlt,
+  email: FaEnvelope,
+  address: FaMapMarkerAlt,
+};
 
 export default function Footer({
   data,
   className = "",
 }: SectionProps<HomeServiceFooterData>) {
   const content = data ?? site.footer;
-  const contact = (content as unknown as { contact?: ContactData }).contact;
-  const contactIcons: Record<string, typeof FaPhoneAlt> = {
-    Phone: FaPhoneAlt,
-    Email: FaEnvelope,
-    Address: FaMapMarkerAlt,
-  };
+  const contact = content.contact;
 
   const headingClass = "text-[18px] font-semibold text-[#191932]";
   const linkClass =
@@ -39,9 +38,11 @@ export default function Footer({
         <div className="grid grid-cols-2 gap-x-5 gap-y-10 sm:gap-x-8 sm:gap-y-12 lg:grid-cols-4 lg:gap-x-10">
           <div className="col-span-2 sm:col-span-1">
             <Link href="/" className="inline-block">
-              <img
+              <Image
                 src={content.logoImage}
                 alt={site.header.site.siteName}
+                width={1800}
+                height={330}
                 className="h-10 w-auto object-contain"
               />
             </Link>
@@ -51,7 +52,7 @@ export default function Footer({
 
             <div className="mt-6 flex items-center gap-3">
               {content.socialLinks.map((social) => {
-                const Icon = socialIcons[social.label.toLowerCase()] ?? FaFacebookF;
+                const Icon = socialIcons[social.icon] ?? FaFacebookF;
                 return (
                   <a
                     key={social.label}
@@ -89,11 +90,11 @@ export default function Footer({
           ))}
 
           <div className="col-span-2 sm:col-span-1">
-            <h4 className={headingClass}>{contact?.title ?? "Contact Us"}</h4>
+            <h4 className={headingClass}>{contact.title}</h4>
             <span className="mt-3 block h-[3px] w-10 rounded-full bg-[#191932]" />
             <ul className="mt-5 space-y-5">
-              {(contact?.items ?? []).map((item) => {
-                const Icon = contactIcons[item.label] ?? FaPhoneAlt;
+              {contact.items.map((item) => {
+                const Icon = contactIcons[item.icon] ?? FaPhoneAlt;
                 return (
                   <li key={item.label}>
                     <a href={item.href} className="group flex items-start gap-4">
@@ -131,14 +132,14 @@ export default function Footer({
               ))}
             </ul>
             <p className="text-center text-[14px] font-medium text-[#191932]/80 lg:text-right">
-              Copyright &copy; PlumbinX. All right reserved. Powered by{" "}
+              {content.copyright.text}{" "}
               <a
-                href="https://www.lestow.com"
+                href={content.copyright.linkHref}
                 target="_blank"
                 rel="noreferrer"
                 className="font-semibold text-[#191932] underline decoration-[#c8f321] decoration-2 underline-offset-4 transition-colors duration-300 hover:text-[#6a8a00]"
               >
-                Lestow
+                {content.copyright.linkLabel}
               </a>
             </p>
           </div>

@@ -1,5 +1,6 @@
 ﻿"use client";
 
+import Image from "next/image";
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -63,9 +64,11 @@ export default function Header({
       onClick={closeMobile}
       className="flex h-full items-center bg-[#c8f321] pl-5 pr-10 sm:pl-7 sm:pr-14 [clip-path:polygon(0_0,100%_0,86%_100%,0_100%)]"
     >
-      <img
+      <Image
         src={content.site.logo.light}
         alt={content.site.siteName}
+        width={1800}
+        height={330}
         className="h-7 w-auto object-contain sm:h-9"
       />
     </Link>

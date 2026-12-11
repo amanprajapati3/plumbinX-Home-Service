@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { FaAward, FaClock, FaDollarSign, FaWrench } from "react-icons/fa";
 import {
@@ -49,6 +50,13 @@ function renderFeatureIcon(icon: string) {
   }
 }
 
+const siteIconMap: Record<string, typeof FaWrench> = { wrench: FaWrench };
+
+function renderSiteIcon(className?: string) {
+  const Icon = siteIconMap[site.icons.eyebrow] ?? FaWrench;
+  return <Icon aria-hidden="true" className={className} />;
+}
+
 export default function WhyChooseUsPage({
   data,
   className = "",
@@ -75,7 +83,7 @@ export default function WhyChooseUsPage({
               style={reveal(0, "-translate-x-8").style}
             >
               <p className="mb-1 inline-flex items-center justify-center gap-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#083f61]">
-                <FaWrench aria-hidden="true" className="shrink-0" />
+                {renderSiteIcon("shrink-0")}
                 <span>{content.eyebrow}</span>
                 <FaWrench aria-hidden="true" className="shrink-0 -scale-x-100" />
               </p>
@@ -126,10 +134,12 @@ export default function WhyChooseUsPage({
 
               {/* Main Photo Container */}
               <div className="group relative aspect-[4/4.3] w-full overflow-hidden rounded-3xl bg-[#f6f7f9] shadow-sm">
-                <img
+                <Image
                   src={media.mainImage}
                   alt={media.mainImageAlt}
-                  className="h-full w-full object-cover object-top transition-transform duration-700 group-hover:scale-105"
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 45vw"
+                  className="object-cover object-top transition-transform duration-700 group-hover:scale-105"
                 />
 
                 {/* Top-Right Wrench Badge */}
@@ -139,11 +149,13 @@ export default function WhyChooseUsPage({
               </div>
 
               {/* Bottom-Left Secondary Portrait Card */}
-              <div className="absolute bottom-2 left-0 z-10 w-36 overflow-hidden rounded-2xl border-4 border-white bg-white shadow-lg sm:w-44">
-                <img
+              <div className="absolute bottom-2 left-0 z-10 aspect-[4/3] w-36 overflow-hidden rounded-2xl border-4 border-white bg-white shadow-lg sm:w-44">
+                <Image
                   src={media.secondaryImage}
                   alt={media.secondaryImageAlt}
-                  className="aspect-[4/3] h-full w-full object-cover object-top"
+                  fill
+                  sizes="176px"
+                  className="object-cover object-top"
                 />
               </div>
 

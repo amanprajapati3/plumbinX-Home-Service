@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { FiArrowUpRight, FiPhoneCall } from "react-icons/fi";
 import { site, type HomeServiceCtaBannerData, type SectionProps } from "@/data";
@@ -15,10 +16,12 @@ export default function CtaBanner({
       <div className="mx-auto max-w-[1320px] px-4 sm:px-6">
         <div className="group relative isolate overflow-hidden rounded-[28px] bg-[#191932] px-6 py-12 text-center sm:px-10 lg:rounded-[40px] ">
           {/* bg image (zooms on hover) */}
-          <img
+          <Image
             src={content.bgImageUrl}
             alt=""
-            className="absolute inset-0 -z-30 h-full w-full object-cover transition-transform duration-[1400ms] ease-out group-hover:scale-110"
+            fill
+            sizes="100vw"
+            className="-z-30 object-cover transition-transform duration-[1400ms] ease-out group-hover:scale-110"
           />
           {/* navy overlay */}
           <div className="absolute inset-0 -z-20 bg-[#191932]/80 transition-colors duration-700 group-hover:bg-[#191932]/70" />
